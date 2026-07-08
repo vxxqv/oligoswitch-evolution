@@ -1,5 +1,4 @@
-# Optional rules are deliberately absent from rule all. Each stops if the named
-# executable or required empirical input is missing, preventing placeholder output.
+# Optional deep-case rules.
 
 rule alignment_sensitivity_external:
     input:

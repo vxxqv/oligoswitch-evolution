@@ -1,6 +1,5 @@
 function estimate_fes(input_csv, output_csv, temperature_kelvin, distance_bins, angle_bins)
-% Estimate a two-dimensional free-energy surface from collective variables.
-% Input columns must include distance_angstrom and angle_degrees.
+% Estimate a 2D free-energy surface.
 data = readtable(input_csv);
 [counts, distance_edges, angle_edges] = histcounts2( ...
     data.distance_angstrom, data.angle_degrees, distance_bins, angle_bins);
