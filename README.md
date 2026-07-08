@@ -29,7 +29,7 @@ The release has three explicitly separated layers. `results/benchmark/` contains
 
 The blueprint traceability matrix in `docs/blueprint_traceability.md` is the authoritative coverage audit. It identifies the implementation, expected output, validation gate, and execution status of every planned component.
 
-## Quick start on Windows PowerShell
+## Windows PowerShell
 
 ```powershell
 py -3.12 -m venv .venv
@@ -73,11 +73,7 @@ The deep-case order is fixed: empirical transition support, ancestral sequence u
 
 ## Citation
 
-Use the metadata in `CITATION.cff`. Add the Zenodo DOI after the first archived release.
-
-## Public release
-
-Run `publish_github_zenodo.ps1` from Windows PowerShell after installing Git and GitHub CLI. The script creates or updates the public GitHub repository, opens the Zenodo GitHub settings page, waits while the repository is enabled, and then creates the release that Zenodo archives.
+Use the metadata in `CITATION.cff`. 
 
 ## License
 
