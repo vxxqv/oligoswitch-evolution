@@ -1,0 +1,7 @@
+family_id,reference_pdb,mobile_pdb,reference_state,mobile_state,anchor_ca_rmsd,matched_identical_ca,sequence_identity_proxy,partner_vector_angle_degrees,partner_distance_delta
+pyrR,1A3C,1NON,dimer,tetramer,2.024861,120.0,0.722892,3.610903,-0.047276
+pyrR,1A3C,1W30,dimer,tetramer,2.303544,91.0,0.514124,6.954584,-0.129294
+triosephosphate_isomerase,1TIM,1B9B,dimer,tetramer,1.931751,114.0,0.447059,1.187692,0.206345
+triosephosphate_isomerase,1HTI,1B9B,dimer,tetramer,1.95825,112.0,0.444444,1.018636,0.198981
+triosephosphate_isomerase,4TIM,1B9B,dimer,tetramer,2.767337,117.0,0.458824,2.456807,-0.684537
+triosephosphate_isomerase,5TIM,1B9B,dimer,tetramer,2.738977,117.0,0.458824,2.381271,-0.584305

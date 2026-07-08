@@ -1,0 +1,141 @@
+{
+  "generated_utc": "2026-08-28T07:56:07.657895+00:00",
+  "tools": [
+    {
+      "name": "MMseqs2",
+      "executable": "mmseqs",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "leakage-safe sequence clustering",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "MAFFT",
+      "executable": "mafft",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "family multiple sequence alignment",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "Clustal Omega",
+      "executable": "clustalo",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "independent multiple-alignment sensitivity analysis",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "PRANK",
+      "executable": "prank",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "indel-aware alignment sensitivity analysis",
+      "required_for": "indel analysis"
+    },
+    {
+      "name": "IQ-TREE 2",
+      "executable": "iqtree2",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "maximum-likelihood phylogenetics",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "Foldseek",
+      "executable": "foldseek",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "structural homology search",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "DSSP",
+      "executable": "mkdssp",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "secondary structure and accessibility",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "MEME",
+      "executable": "meme",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "protein motif discovery",
+      "required_for": "full-scale"
+    },
+    {
+      "name": "IUPred3",
+      "executable": "iupred3.py",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "intrinsic-disorder and context annotation",
+      "required_for": "mechanism analysis"
+    },
+    {
+      "name": "R",
+      "executable": "Rscript",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "mixed models, phylogenetic sensitivity, and publication graphics",
+      "required_for": "inference"
+    },
+    {
+      "name": "AlphaFold/ColabFold",
+      "executable": "colabfold_batch",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "competing-stoichiometry structure prediction",
+      "required_for": "deep cases"
+    },
+    {
+      "name": "OpenMM",
+      "executable": "openmm",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "replicate molecular simulation alternative",
+      "required_for": "deep cases"
+    },
+    {
+      "name": "FoldX",
+      "executable": "foldx",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "targeted stability and interface perturbation",
+      "required_for": "deep cases"
+    },
+    {
+      "name": "RosettaScripts",
+      "executable": "rosetta_scripts",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "independent energetic perturbation",
+      "required_for": "deep cases"
+    },
+    {
+      "name": "GROMACS",
+      "executable": "gmx",
+      "available": false,
+      "resolved_path": null,
+      "version_text": null,
+      "purpose": "explicit-solvent molecular dynamics",
+      "required_for": "deep cases"
+    }
+  ],
+  "interpretation": "Availability only. A detected executable is not evidence that a full-scale analysis was run."
+}

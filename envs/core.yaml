@@ -1,0 +1,12 @@
+name: oligoswitch-core
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy=2.1
+  - pyyaml=6.0
+  - pyarrow=17
+  - pandas=2.2
+  - pillow=12
+  - pip
+  - pip:
+      - -e ..

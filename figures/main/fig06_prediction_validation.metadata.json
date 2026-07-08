@@ -1,0 +1,14 @@
+{
+  "figure": "figures\\main\\fig06_prediction_validation.png",
+  "analytical_question": "Do integrated features generalize to families excluded from training?",
+  "takeaway": "The integrated model is compared with interpretable ablations and a label-permutation null.",
+  "source_sha256": {
+    "results\\validation\\prediction\\ablation_performance.csv": "05f38c3f6e1bdfef6398a361dd7f5d79fc0c9515d252af9221084d4efbabe745",
+    "results\\validation\\prediction\\family_held_out_predictions.csv": "adfa021d68d9a0710109866b09658ddcb0674b73cfeb51ad17998ab27a7e22cb",
+    "results\\validation\\prediction\\calibration.csv": "2251d6e14a17e157a39367a29933e7b64bd559311184b065523da146e4feb83b",
+    "results\\validation\\prediction\\label_permutation_null.csv": "f5abba410adc4f89fba3144e88efa1d9336d4e640977e9c987cc0db3c60ca616"
+  },
+  "generated_utc": "2026-08-27T15:54:39.170471+00:00",
+  "seed": 20260827,
+  "renderer": "Pillow"
+}

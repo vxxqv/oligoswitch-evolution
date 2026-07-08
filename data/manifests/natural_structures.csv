@@ -1,0 +1,15 @@
+family_id,pdb_id,assembly_id,expected_state,expected_chain_count,evidence,source_doi
+pyrR,1A3C,1,dimer,2,author-defined biological assembly,10.1016/S0969-2126(98)00142-5
+pyrR,1NON,1,tetramer,4,author-defined biological assembly,10.1016/S0022-2836(05)80085-0
+pyrR,1W30,1,tetramer,4,author and software-defined biological assembly,10.1107/S0907444904019714
+triosephosphate_isomerase,1B9B,1,tetramer,4,author and PISA-defined biological assembly,10.1002/(SICI)1097-0134(19991115)37:3<441::AID-PROT10>3.0.CO;2-U
+triosephosphate_isomerase,1TIM,1,dimer,2,author and PISA-defined biological assembly,10.1021/bi00380a006
+triosephosphate_isomerase,1HTI,1,dimer,2,author and PISA-defined biological assembly,10.1006/jmbi.1995.0318
+triosephosphate_isomerase,4TIM,1,dimer,2,author and PISA-defined biological assembly,10.1016/0022-2836(92)90370-3
+triosephosphate_isomerase,5TIM,1,dimer,2,author and PISA-defined biological assembly,10.1002/j.1460-2075.1991.tb07784.x
+methionine_adenosyltransferase,5T8T,1,dimer,2,Protplex and RCSB biological assembly,10.1002/pro.4352
+methionine_adenosyltransferase,5H9U,1,tetramer,4,Protplex and RCSB biological assembly,10.1002/pro.4352
+tryptophan_attenuation_protein,3ZTE,1,undecamer,11,primary structure comparison,10.1371/journal.pone.0025296
+tryptophan_attenuation_protein,3ZZL,1,dodecamer,12,primary structure comparison and native mass spectrometry,10.1371/journal.pone.0025296
+citrate_synthase,8QWB,1,dimer,2,RCSB assembly is dimeric while the primary mass-photometry study assigns the enzyme to a hexameric type-III lineage; retained as source discordance,10.1038/s41467-024-54408-6
+citrate_synthase,8QZP,1,octamer,8,primary paper and RCSB biological assembly,10.1038/s41467-024-54408-6

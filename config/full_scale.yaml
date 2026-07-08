@@ -1,0 +1,43 @@
+dataset:
+  state_space_primary: [M, D, T, H]
+  retain_explicit_states_sensitivity: [trimer, hexamer]
+  biological_assembly_only: true
+  soluble_homomers_primary: true
+  collapse_replicate_structures: true
+
+sequence:
+  mmseqs_broad_identity: 0.25
+  leakage_identity: 0.40
+  minimum_alignment_coverage: 0.75
+  mafft_mode: linsi
+  minimum_column_occupancy: 0.70
+  guidance2_bootstraps: 100
+
+motifs:
+  widths: [4, 5, 6, 7, 8, 9, 10, 12, 15]
+  occurrence_model: zoops
+  inferential_unit: family
+  within_family_permutations: 10000
+  fdr_method: benjamini_hochberg
+
+phylogeny:
+  iqtree_model_selection: MFP
+  ultrafast_bootstraps: 1000
+  sh_alrt_replicates: 1000
+  stochastic_map_initial_draws: 1000
+  stochastic_map_maximum_draws: 10000
+  convergence_relative_change: 0.01
+
+prediction:
+  split_unit: family
+  outer_folds: 5
+  inner_folds: 4
+  primary_metric: average_precision
+  secondary_metrics: [macro_f1, balanced_accuracy, roc_auc, brier_score, calibration_error]
+
+deep_cases:
+  count: [2, 4]
+  path_draws: [10000, 100000]
+  md_replicates: 3
+  md_temperature_kelvin: 300
+  md_ionic_strength_molar: 0.15

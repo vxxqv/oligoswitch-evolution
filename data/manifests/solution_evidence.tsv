@@ -1,0 +1,6 @@
+family	accession	method	reported_state	concentration	conditions	citation_doi	independence_channel	quality	use
+Prokaryotic citrate synthase	study cohort	mass photometry	multiple	study-specific	published buffers	10.1038/s41467-024-54408-6	solution	high	empirical calibration target
+Methionine S-adenosyltransferase	EcMAT	SEC	tetramer	1.56-100 uM	concentration series	10.1002/pro.4352	solution	high	deep-case support
+Methionine S-adenosyltransferase	NgMAT	SEC	dimer or substrate-induced tetramer	10-100 uM	with and without substrates	10.1002/pro.4352	solution	high	deep-case support
+Bacterial solution benchmark	17 proteins	native MS, MP, SAXS, SEC	mixtures	method-specific	concentration series	10.1039/D2SC02794A	solution	high	emission-model calibration source
+

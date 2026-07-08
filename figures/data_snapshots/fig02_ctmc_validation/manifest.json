@@ -1,0 +1,22 @@
+[
+  {
+    "source": "results\\validation\\ctmc\\model_comparison.csv",
+    "snapshot": "figures\\data_snapshots\\fig02_ctmc_validation\\model_comparison.csv",
+    "sha256": "91624b1c4c5213d2b9634b538a7d0060208a3c7cffda8da63571a79b9cc2465a"
+  },
+  {
+    "source": "results\\validation\\ctmc\\q_matrix_long.csv",
+    "snapshot": "figures\\data_snapshots\\fig02_ctmc_validation\\q_matrix_long.csv",
+    "sha256": "7438ed462d91fb466a7a261d804462e88f6a68e64d11cfd5852ea239878aed78"
+  },
+  {
+    "source": "results\\validation\\ctmc\\endpoint_counts.csv",
+    "snapshot": "figures\\data_snapshots\\fig02_ctmc_validation\\endpoint_counts.csv",
+    "sha256": "6bf947dadf7ee1c65126d54a879dd7a7ce05e63fc8e1fbb4bc4e633a63e4c720"
+  },
+  {
+    "source": "results\\validation\\ctmc\\wolfram_matrix_validation.json",
+    "snapshot": "figures\\data_snapshots\\fig02_ctmc_validation\\wolfram_matrix_validation.json",
+    "sha256": "19649638a49b8134416eab589cac3f9f932fcf288979f2b67910766de8cc644c"
+  }
+]

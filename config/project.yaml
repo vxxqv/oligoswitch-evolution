@@ -1,0 +1,24 @@
+project:
+  name: oligoswitch-evolution
+  version: 0.1.0
+  seed: 20260827
+
+benchmark:
+  manifest: data/manifests/benchmark_structures.csv
+  raw_dir: data/raw
+  output_dir: results/benchmark
+  figure_dir: figures/benchmark
+
+interfaces:
+  heavy_atom_cutoff_angstrom: 5.0
+  residue_contact_cutoff_angstrom: 5.0
+  minimum_contacting_residues: 5
+
+assembly_qc:
+  allowed_states: [2, 4]
+  minimum_protein_chains: 2
+  maximum_missing_ca_fraction: 0.20
+
+provenance:
+  hash_algorithm: sha256
+  timestamp_timezone: UTC

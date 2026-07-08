@@ -1,0 +1,36 @@
+configfile: "config/project.yaml"
+
+include: "rules/acquire.smk"
+include: "rules/benchmark.smk"
+include: "rules/validation.smk"
+include: "rules/sequence.smk"
+include: "rules/phylogenetics.smk"
+include: "rules/modeling.smk"
+include: "rules/next_steps.smk"
+include: "rules/external_deep_cases.smk"
+
+rule all:
+    input:
+        "results/benchmark/assembly_features.csv",
+        "results/benchmark/interface_features.csv",
+        "results/benchmark/homolog_geometry.csv",
+        "results/benchmark/provenance.json",
+        "figures/benchmark/benchmark_interface_contacts.svg",
+        "results/empirical_atlas/mapped_interface_contrasts.csv",
+        "results/empirical_atlas/residue_position_events.csv",
+        "results/empirical_atlas/hero_figure_metadata.json",
+        "figures/main/fig01_empirical_structural_atlas.png",
+        "figures/main/fig02_empirical_mechanism_atlas.png",
+        "figures/main/fig03_residue_interface_rewiring.png",
+        "results/validation/simulation_manifest.json",
+        "figures/main/fig01_multiscale_workflow.png",
+        "figures/main/fig02_ctmc_validation.png",
+        "figures/main/fig03_stochastic_mapping.png",
+        "figures/main/fig04_sequence_motif_validation.png",
+        "figures/main/fig06_prediction_validation.png",
+        "figures/main/fig07_mutational_paths.png",
+        "figures/main/fig08_free_energy_validation.png",
+        "results/next_steps/summary.json",
+        "figures/main/fig11_natural_topology_indel_function.png",
+        "figures/main/fig12_latent_state_robustness.png",
+        "results/release_audit.ok"
