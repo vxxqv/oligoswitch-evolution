@@ -1,0 +1,18 @@
+{
+  "assemblies": 14,
+  "topology_contrasts": 9,
+  "natural_pairwise_indel_blocks": 89,
+  "interface_ligand_pairs": 864,
+  "interface_residues_within_8A_of_ligand": 364,
+  "latent_validation_replicates": 60,
+  "mean_hard_scale_error": 0.971340287421512,
+  "mean_soft_scale_error": 0.5198302008910447,
+  "mean_paired_error_reduction": 0.45151008653046726,
+  "paired_error_reduction_bootstrap_95CI": [
+    0.33961283975616363,
+    0.563734876390856
+  ],
+  "fraction_replicates_soft_error_lower": 0.6833333333333333,
+  "assemblies_topology_stable_at_3_vs_10_contact_thresholds": 13,
+  "interpretation": "Coordinate-derived natural-pilot results are separated from controlled latent-model validation and prospective infrastructure tests."
+}

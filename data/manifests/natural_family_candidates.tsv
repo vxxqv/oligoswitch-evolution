@@ -1,0 +1,13 @@
+family	domain_or_scope	state_contrast	orthogonal_evidence	primary_doi	status
+PyrR	pyrimidine attenuation regulatory protein	dimer to tetramer	biochemical and ligand-linked structural experiments	10.1126/science.1254346	executed coordinate benchmark
+Triosephosphate isomerase	TIM barrel enzyme	dimer to tetramer	published comparative structural analysis	10.1073/pnas.1120028109	executed coordinate benchmark
+Prokaryotic citrate synthase	central metabolic enzyme	multiple states including dimers, hexamers, octamers and higher assemblies	mass photometry, cryo-EM, ancestral reconstruction	10.1038/s41467-024-54408-6	priority natural cohort
+Methionine S-adenosyltransferase	bacterial MAT	dimer to tetramer and substrate-induced assembly	concentration-series size exclusion chromatography	10.1002/pro.4352	priority deep case
+Cyclohexadienyl dehydratase	CDT	monomer to trimer	ancestral reconstruction, kinetics, structural and dynamic experiments	10.1002/pro.4323	priority deep case
+Broad homologous indel cohort	multiple conserved folds	monomer to homomer and reverse	comparative structural stability analysis	10.1073/pnas.1012799107	indel discovery source
+Seventeen-protein bacterial solution benchmark	multiple families	concentration-dependent mixed oligomer populations	native mass spectrometry, mass photometry, SAXS and SEC	10.1039/D2SC02794A	solution calibration source
+Tryptophan RNA-binding attenuation protein	TRAP ring regulator	undecamer to dodecamer	crystallography and native mass spectrometry	10.1371/journal.pone.0025296	executed coordinate benchmark
+Glycosyltransferases	multiple glycosyltransferase folds	monomer to homomer and reverse	comparative structures and interface-localized indels	10.1016/j.jmb.2010.03.059	priority indel cohort
+Form II Rubisco	ribulose-1,5-bisphosphate carboxylase/oxygenase	dimer to higher-order oligomers	ancestral reconstruction, biochemistry and structures	10.1016/j.cub.2023.10.053	priority deep case
+Geranylgeranylglyceryl phosphate synthase	archaeal lipid-biosynthesis enzyme	dimer to hexamer	ancestral reconstruction and experimental structures	10.1002/pro.4016	priority deep case
+Homooligomer binding-mode atlas	nine structurally conserved families	interface mode turnover	PDB-wide evolutionary structural comparison	10.1016/j.jmb.2009.10.052	discovery cohort source

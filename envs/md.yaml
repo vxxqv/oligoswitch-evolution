@@ -1,0 +1,9 @@
+name: oligoswitch-md
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - openmm=8.2
+  - mdtraj=1.10
+  - numpy=2.1
+  - pandas=2.2
+  - gromacs=2024.3

@@ -1,0 +1,17 @@
+[
+  {
+    "source": "results\\validation\\motifs\\family_aware_motifs.csv",
+    "snapshot": "figures\\data_snapshots\\fig04_sequence_motifs\\family_aware_motifs.csv",
+    "sha256": "6f962b8ccb728f45cf46cfb5c0b063d64911731a2700e25d5c9a4f66b569927c"
+  },
+  {
+    "source": "results\\validation\\motifs\\state_information_profile.csv",
+    "snapshot": "figures\\data_snapshots\\fig04_sequence_motifs\\state_information_profile.csv",
+    "sha256": "8e413623f7dea703e08db1dd6b8c240ae3956b06cd824a50b64e073e1a82aa04"
+  },
+  {
+    "source": "results\\validation\\motifs\\synthetic_family_alignment.fasta",
+    "snapshot": "figures\\data_snapshots\\fig04_sequence_motifs\\synthetic_family_alignment.fasta",
+    "sha256": "56d2865c27f363408aa79c0a6c222eafeb1e4124722ada4be92f92ea0d50b0a9"
+  }
+]

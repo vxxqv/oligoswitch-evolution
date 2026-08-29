@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#1a1a1a}.axis{stroke:#222;stroke-width:1.2}.grid{stroke:#d9d9d9;stroke-width:0.8}</style>
+<text x="100" y="28" font-size="20" font-weight="700">Benchmark interface-contact burden</text>
+<text x="100" y="47" font-size="12" fill="#555">Protein residue pairs within 5.0 Angstrom in the strongest chain interface</text>
+<line class="grid" x1="100" y1="400.0" x2="950" y2="400.0"/>
+<text x="90" y="404.0" text-anchor="end" font-size="11">0</text>
+<line class="grid" x1="100" y1="331.0" x2="950" y2="331.0"/>
+<text x="90" y="335.0" text-anchor="end" font-size="11">31</text>
+<line class="grid" x1="100" y1="262.0" x2="950" y2="262.0"/>
+<text x="90" y="266.0" text-anchor="end" font-size="11">61</text>
+<line class="grid" x1="100" y1="193.0" x2="950" y2="193.0"/>
+<text x="90" y="197.0" text-anchor="end" font-size="11">92</text>
+<line class="grid" x1="100" y1="124.0" x2="950" y2="124.0"/>
+<text x="90" y="128.0" text-anchor="end" font-size="11">123</text>
+<line class="grid" x1="100" y1="55.0" x2="950" y2="55.0"/>
+<text x="90" y="59.0" text-anchor="end" font-size="11">153</text>
+<line class="axis" x1="100" y1="55" x2="100" y2="400"/>
+<line class="axis" x1="100" y1="400" x2="950" y2="400"/>
+<rect x="117.0" y="253.9" width="72.2" height="146.1" fill="#2C7FB8" rx="2"/>
+<text x="153.1" y="247.9" text-anchor="middle" font-size="11">65</text>
+<text x="153.1" y="418" text-anchor="end" font-size="11" transform="rotate(-48 153.1 418)">1A3C (dimer)</text>
+<rect x="223.2" y="258.3" width="72.2" height="141.7" fill="#D95F0E" rx="2"/>
+<text x="259.4" y="252.3" text-anchor="middle" font-size="11">63</text>
+<text x="259.4" y="418" text-anchor="end" font-size="11" transform="rotate(-48 259.4 418)">1NON (tetramer)</text>
+<rect x="329.5" y="276.3" width="72.2" height="123.7" fill="#D95F0E" rx="2"/>
+<text x="365.6" y="270.3" text-anchor="middle" font-size="11">55</text>
+<text x="365.6" y="418" text-anchor="end" font-size="11" transform="rotate(-48 365.6 418)">1W30 (tetramer)</text>
+<rect x="435.8" y="103.2" width="72.2" height="296.8" fill="#D95F0E" rx="2"/>
+<text x="471.9" y="97.2" text-anchor="middle" font-size="11">132</text>
+<text x="471.9" y="418" text-anchor="end" font-size="11" transform="rotate(-48 471.9 418)">1B9B (tetramer)</text>
+<rect x="542.0" y="121.2" width="72.2" height="278.8" fill="#2C7FB8" rx="2"/>
+<text x="578.1" y="115.2" text-anchor="middle" font-size="11">124</text>
+<text x="578.1" y="418" text-anchor="end" font-size="11" transform="rotate(-48 578.1 418)">1TIM (dimer)</text>
+<rect x="648.2" y="92.0" width="72.2" height="308.0" fill="#2C7FB8" rx="2"/>
+<text x="684.4" y="86.0" text-anchor="middle" font-size="11">137</text>
+<text x="684.4" y="418" text-anchor="end" font-size="11" transform="rotate(-48 684.4 418)">1HTI (dimer)</text>
+<rect x="754.5" y="134.7" width="72.2" height="265.3" fill="#2C7FB8" rx="2"/>
+<text x="790.6" y="128.7" text-anchor="middle" font-size="11">118</text>
+<text x="790.6" y="418" text-anchor="end" font-size="11" transform="rotate(-48 790.6 418)">4TIM (dimer)</text>
+<rect x="860.8" y="132.4" width="72.2" height="267.6" fill="#2C7FB8" rx="2"/>
+<text x="896.9" y="126.4" text-anchor="middle" font-size="11">119</text>
+<text x="896.9" y="418" text-anchor="end" font-size="11" transform="rotate(-48 896.9 418)">5TIM (dimer)</text>
+<text x="20" y="227.5" font-size="12" transform="rotate(-90 20 227.5)">Residue-contact pairs</text>
+</svg>

@@ -1,0 +1,6 @@
+name: oligoswitch-structure-prediction
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - colabfold=1.5.5
+

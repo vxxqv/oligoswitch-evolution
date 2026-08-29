@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-08-28T08:14:28.318227+00:00",
+  "files": [
+    {
+      "file": "latent_validation.tsv",
+      "bytes": 7176
+    },
+    {
+      "file": "evidence_stability_surface.tsv",
+      "bytes": 21897
+    },
+    {
+      "file": "latent_paired_improvement_bootstrap.tsv",
+      "bytes": 251800
+    },
+    {
+      "file": "summary.json",
+      "bytes": 753
+    }
+  ]
+}

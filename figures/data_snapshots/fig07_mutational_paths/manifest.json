@@ -1,0 +1,17 @@
+[
+  {
+    "source": "results\\validation\\mutational_paths\\all_path_scores.csv",
+    "snapshot": "figures\\data_snapshots\\fig07_mutational_paths\\all_path_scores.csv",
+    "sha256": "a9e02151c6ff0dfc1bd794627b38cdbc1dedd115997ea97dce3669b72a76865e"
+  },
+  {
+    "source": "results\\validation\\mutational_paths\\top_path_steps.csv",
+    "snapshot": "figures\\data_snapshots\\fig07_mutational_paths\\top_path_steps.csv",
+    "sha256": "75649dbe84267b200f04e499ce6532097ae236ba8d606dbfb835597332eb7593"
+  },
+  {
+    "source": "results\\validation\\mutational_paths\\sampling_convergence.csv",
+    "snapshot": "figures\\data_snapshots\\fig07_mutational_paths\\sampling_convergence.csv",
+    "sha256": "a0d51908d1148b457e3d40c634eeaf4916285c4b603fc540073ff8cb2caaf11e"
+  }
+]

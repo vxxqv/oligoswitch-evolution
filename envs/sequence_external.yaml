@@ -1,0 +1,9 @@
+name: oligoswitch-sequence-external
+channels: [conda-forge, bioconda]
+dependencies:
+  - mafft=7.526
+  - clustalo=1.2.4
+  - prank=170427
+  - trimal=1.4.1
+  - meme=5.5.7
+

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.snakemake/
+logs/
+results/tmp/
+work/
+manuscript/
+*.docx
+*.pdf
+*_Manuscript*
+*.DS_Store
+Thumbs.db

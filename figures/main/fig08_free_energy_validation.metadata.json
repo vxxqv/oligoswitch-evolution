@@ -1,0 +1,13 @@
+{
+  "figure": "figures\\main\\fig08_free_energy_validation.png",
+  "analytical_question": "Can the FES estimator recover known shifts in controlled trajectories?",
+  "takeaway": "The estimator resolves the imposed progression while preserving the boundary between validation data and molecular evidence.",
+  "source_sha256": {
+    "results\\validation\\free_energy\\collective_variable_samples.csv": "7f219f72eb0d529fa67b19f422cf57872dca9d075de35a0948f877731ab841a1",
+    "results\\validation\\free_energy\\replicate_summary.csv": "0da119670e6d15da5836331e56dd72a65a972927490c1c7bdf1229ee17f33c64",
+    "results\\validation\\free_energy\\fes_grids.csv": "04f3167e2b785045665b47ce1370cbff6f7e54cfd905eeec5683b984bb4d6a14"
+  },
+  "generated_utc": "2026-08-27T15:54:39.951607+00:00",
+  "seed": 20260827,
+  "renderer": "Pillow"
+}

@@ -1,0 +1,25 @@
+{
+  "assemblies": 8,
+  "contact_cutoff_A": 5.0,
+  "contrasts": 6,
+  "evidence_layer": "empirical_coordinate_derived_pilot",
+  "families": 2,
+  "figures": [
+    "figures/main/fig01_empirical_structural_atlas.png",
+    "figures/main/fig02_empirical_mechanism_atlas.png",
+    "figures/main/fig03_residue_interface_rewiring.png"
+  ],
+  "input_sha256": {
+    "data\\manifests\\benchmark_structures.csv": "aa1b8ae17df961fe7e559bcd408e516f6043ec71381466f7332e99a6c96f1e1b",
+    "data\\raw\\1A3C-assembly1.pdb": "aaab45c206a367c714eba17205c479dd81e940c96043df268d9bcafedd4db245",
+    "data\\raw\\1B9B-assembly1.pdb": "7464eaf58bd062c827d91c79fcefb2412ea16b0277ae0eddaee811c6b613156e",
+    "data\\raw\\1HTI-assembly1.pdb": "da832be5155b727bb339f374775aacbf9e1d4f1f4b4d0e319bb514d88828faaf",
+    "data\\raw\\1NON-assembly1.pdb": "848588a7cc789384ff0e3fa95eff19eba4a7fc8e0975a3b19908e86e847c3e92",
+    "data\\raw\\1TIM-assembly1.pdb": "ce720456402eaaef92dd989ca00c6dbef3e8d73a9d02b5ceaff7b399b4be0102",
+    "data\\raw\\1W30-assembly1.pdb": "b91f01110998207499f58065a8281eb796492d2a3d1e6eb897f2fdb99bbeef58",
+    "data\\raw\\4TIM-assembly1.pdb": "df5d587a413433f1c1f3cb09189b87d8dd40382778b07a4f2046e1e1e5fa242f",
+    "data\\raw\\5TIM-assembly1.pdb": "a62e579bdced8d9e833f9df15c14c94c0c5fe711973188dc8e81a4515b416353"
+  },
+  "interpretation_boundary": "descriptive pilot; no prevalence, causal-residue, or family-general inference",
+  "mapping_rule": "global alignment; identical residues for conservative homologous contact mapping"
+}

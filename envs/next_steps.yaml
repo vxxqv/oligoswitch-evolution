@@ -1,0 +1,7 @@
+name: oligoswitch-next-steps
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy=2.0
+  - pillow=10.4
+

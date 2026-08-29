@@ -1,0 +1,13 @@
+{
+  "figure": "figures\\main\\fig07_mutational_paths.png",
+  "analytical_question": "Does mutation order constrain accessible routes?",
+  "takeaway": "Exact enumeration reveals strong order dependence and provides a target for Monte Carlo convergence tests.",
+  "source_sha256": {
+    "results\\validation\\mutational_paths\\all_path_scores.csv": "a9e02151c6ff0dfc1bd794627b38cdbc1dedd115997ea97dce3669b72a76865e",
+    "results\\validation\\mutational_paths\\top_path_steps.csv": "75649dbe84267b200f04e499ce6532097ae236ba8d606dbfb835597332eb7593",
+    "results\\validation\\mutational_paths\\sampling_convergence.csv": "a0d51908d1148b457e3d40c634eeaf4916285c4b603fc540073ff8cb2caaf11e"
+  },
+  "generated_utc": "2026-08-27T15:54:39.407328+00:00",
+  "seed": 20260827,
+  "renderer": "Pillow"
+}

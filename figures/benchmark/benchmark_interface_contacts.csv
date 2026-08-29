@@ -1,0 +1,9 @@
+family_id,pdb_id,assembly_id,expected_state,expected_chain_count,observed_chain_count,qc_pass,qc_reasons,minimum_chain_length,maximum_chain_length,ca_completeness_proxy,strongest_interface_residue_contacts,strongest_interface_residues,radius_of_gyration,centroid_distance_min,centroid_distance_mean,centroid_distance_max
+pyrR,1A3C,1,dimer,2,2,True,pass,166,166,1.0,65,46,21.064951,28.354395,28.354395,28.354395
+pyrR,1NON,1,tetramer,4,4,True,pass,161,161,1.0,63,43,25.02787,28.307119,31.828373,37.076438
+pyrR,1W30,1,tetramer,4,4,True,pass,174,177,1.0,55,41,25.70078,28.225081,32.487252,39.498936
+triosephosphate_isomerase,1B9B,1,tetramer,4,4,True,pass,252,255,1.0,132,85,32.899005,34.942393,44.810756,55.829312
+triosephosphate_isomerase,1TIM,1,dimer,2,2,True,pass,247,247,1.0,124,78,24.515558,34.736048,34.736048,34.736048
+triosephosphate_isomerase,1HTI,1,dimer,2,2,True,pass,248,248,1.0,137,75,24.320815,34.743412,34.743412,34.743412
+triosephosphate_isomerase,4TIM,1,dimer,2,2,True,pass,249,249,1.0,118,74,24.703215,35.62693,35.62693,35.62693
+triosephosphate_isomerase,5TIM,1,dimer,2,2,True,pass,249,249,1.0,119,74,24.679184,35.526698,35.526698,35.526698
