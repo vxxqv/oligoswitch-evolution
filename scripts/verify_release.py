@@ -55,8 +55,6 @@ REQUIRED = [
     "figures/main/consolidated/figure5_paths_energy.png",
     "figures/main/consolidated/figure6_workflow.png",
     "docs/data_dictionary.md",
-    "docs/full_scale_analysis_plan.md",
-    "docs/blueprint_traceability.md",
     "results/validation/simulation_manifest.json",
     "figures/main/fig01_multiscale_workflow.png",
     "figures/main/fig02_ctmc_validation.png",
@@ -68,7 +66,6 @@ REQUIRED = [
     "R/stochastic_character_mapping.R",
     "R/fit_transition_models.R",
     "matlab/estimate_fes.m",
-    "publish_github_zenodo.ps1",
 ]
 
 

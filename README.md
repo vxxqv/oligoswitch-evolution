@@ -1,35 +1,22 @@
 # OligoSwitch Evolution
 
-OligoSwitch Evolution is a reproducible reference implementation for auditing and analyzing evolutionary changes in homomeric protein oligomeric state. The repository separates experimentally anchored assembly evidence from structural descriptors, phylogenetic inference, and prediction so that uncertainty in one layer is not mistaken for certainty in another.
+Structural bioinformatics framework for studying evolutionary changes in homomeric protein oligomeric state.
 
-## What is included
+## Repository contents
 
-- a versioned natural manifest containing 14 RCSB biological assemblies from five families
-- deterministic biological-assembly acquisition with SHA256 checksums
-- a dependency-light PDB parser for protein heavy atoms and C-alpha coordinates
-- assembly QC, interface contact, chemistry, and centroid-geometry features
-- homolog-aware dimer orientation comparisons using sequence alignment and Kabsch superposition
-- conservative residue-mapped interface footprints, contact-pair retention, chemical-class deltas, and assembly principal coordinates
-- whole-assembly interface graphs, topology and threshold sensitivity, indel blocks, and ligand proximity
-- latent oligomeric-state pruning with soft tips, source-emission matrices, and source-conflict surfaces
-- six consolidated multipanel hero figures backed by frozen source tables
-- family-aware sequence alignment QC, state-information profiles, k-mer motif discovery, within-family permutation, and false-discovery-rate control
-- continuous-time Markov chain simulation, likelihood fitting, independent matrix validation, and endpoint-conditioned stochastic character mapping
-- sequence-guided rigid-body geometry, interface chemistry, residue-contact networks, and collective variables
-- family-held-out regularized prediction, feature ablation, calibration, and label-permutation controls
-- exact and Monte Carlo mutational paths plus replicated free-energy-surface estimation
-- provenance-capturing adapters or gated rules for MMseqs2, MAFFT, Clustal Omega, PRANK, IUPred3, trimAl, MEME, IQ-TREE 2, Foldseek, DSSP, AlphaFold or ColabFold, FoldX, RosettaScripts, OpenMM, GROMACS, and R
-- full-scale R specifications for stochastic character mapping, mixed-effects inference, and multinomial transition models
-- a MATLAB implementation of the two-dimensional free-energy estimator
-- Snakemake orchestration, unit tests, provenance records, and release validation
+- 14 RCSB biological assemblies from five protein families
+- assembly, interface, geometry, topology, indel, motif, and ligand-proximity analyses
+- uncertainty-aware phylogenetic models and stochastic character mapping
+- family-held-out prediction, mutational-path analysis, and free-energy simulations
+- six consolidated multipanel figures with frozen source data
+- Python, R, MATLAB, and Snakemake implementations
+- checksums, provenance records, environment files, and unit tests
 
-## Scientific scope
+## Study scope
 
-The release has three explicitly separated layers. `results/benchmark/` contains the detailed two-family geometry benchmark. `results/next_steps/` contains executed whole-assembly, indel, ligand-proximity, soft-tip, and prospective-infrastructure analyses for the 14-assembly natural cohort. `results/validation/` contains executed controlled simulations and numerical validations. `workflow/rules/`, `R/`, `matlab/`, and the configuration files contain the externally gated full-scale workflow. Simulation recovery is evidence that code behaves as designed, not evidence for the prevalence of a mechanism in nature.
+`results/benchmark/` contains the two-family structural benchmark. `results/next_steps/` contains analyses of the 14-assembly natural cohort. `results/validation/` contains controlled simulations and numerical validation. Simulated recovery tests validate the implementation and remain separate from natural biological evidence.
 
-The blueprint traceability matrix in `docs/blueprint_traceability.md` is the authoritative coverage audit. It identifies the implementation, expected output, validation gate, and execution status of every planned component.
-
-## Windows PowerShell
+## Quick start
 
 ```powershell
 py -3.12 -m venv .venv
@@ -46,35 +33,36 @@ python -m unittest discover -s tests -v
 python scripts\verify_release.py
 ```
 
-With Snakemake installed, the same benchmark is run with:
+Run the Snakemake workflow with:
 
 ```powershell
 snakemake --cores 1 --configfile config\project.yaml
 ```
 
-## Outputs
+## Structure
 
-The benchmark writes immutable downloaded coordinates to `data/raw/`, checksum and request provenance to `data/manifests/`, and assembly features to `results/benchmark/`. Natural topology, graph-edit, indel, functional-proximity, latent-model, source-conflict, AlphaFold Database, and freeze-and-reveal outputs are stored in `results/next_steps/`. Residue-mapped empirical contrasts, positional events, sequence-identity matrices, principal coordinates, and figure provenance are stored in `results/empirical_atlas/`. Controlled validation writes complete raw and summary tables to `results/validation/`. Figure images, consolidated heroes, metadata, and source snapshots are stored in `figures/main/` and `figures/data_snapshots/`.
+| Path | Contents |
+|---|---|
+| `data/` | Manifests and immutable coordinate snapshots |
+| `src/oligoswitch/` | Core analysis library |
+| `scripts/` | Analysis entry points |
+| `results/` | Derived outputs and provenance |
+| `figures/` | Figures and frozen source tables |
+| `workflow/`, `R/`, `matlab/` | Extended workflows |
+| `tests/` | Unit tests |
 
-## Full-scale execution
+## Reproducibility
 
-Full-scale rules are intentionally opt-in because they require database snapshots, licensed programs, or substantial compute. Configure `config/full_scale.yaml`, provide the required files under `data/full_scale/`, and run the relevant Snakemake targets with the matching environment. Start by recording the external-tool preflight. Never copy simulated labels or generated feature tables into `results/full_scale/`.
-
-The deep-case order is fixed: empirical transition support, ancestral sequence uncertainty, switch-residue prioritization, reciprocal energetic perturbation, competing stoichiometry prediction, replicate dynamics, and free-energy analysis. A case that fails an upstream gate does not progress merely to produce a figure.
-
-## Reproducibility rules
-
-1. Raw coordinates are never edited in place.
-2. Every downloaded file has a URL, retrieval time, byte count, and SHA256 digest.
-3. Every stochastic operation requires an explicit seed.
-4. Family identifiers, not individual structures or residues, define validation splits.
-5. Assembly labels are treated as evidence-backed observations with explicit confidence tiers.
-6. Predicted complexes are secondary evidence and are never relabeled as experimental assemblies.
+- Raw coordinates are not edited in place.
+- Downloads include URLs, timestamps, byte counts, and SHA256 digests.
+- Stochastic analyses use explicit seeds.
+- Predictive evaluation is split by protein family.
+- Experimental, predicted, and simulated evidence remain separate.
 
 ## Citation
 
-Use the metadata in `CITATION.cff`. 
+Use `CITATION.cff`. Add the Zenodo DOI after the archived release is available.
 
 ## License
 
-Code is released under the MIT License. RCSB PDB coordinate data are downloaded from the official archive and remain subject to the RCSB PDB data-use policy.
+Code is available under the MIT License. RCSB PDB coordinate files remain subject to the RCSB PDB data-use policy.
