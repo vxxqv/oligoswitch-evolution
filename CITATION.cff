@@ -1,13 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this software, cite the archived release and the associated article."
+message: "Cite the archived release used for your analysis."
 title: "OligoSwitch Evolution"
 type: software
-version: 0.1.0
-date-released: 2026-08-27
+authors:
+  - family-names: "Patni"
+    given-names: "Vivaan"
+    affiliation: "Independent Researcher"
+version: 2.0.0
+date-released: 2026-11-28
+repository-code: "https://github.com/vxxqv/oligoswitch-evolution"
+url: "https://github.com/vxxqv/oligoswitch-evolution/releases/tag/v2.0.0"
 license: MIT
 keywords:
   - protein oligomerization
-  - structural bioinformatics
   - molecular evolution
-  - biological assembly
-  - phylogenetics
+  - stochastic mapping
+  - structural bioinformatics
