@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "study_summary_matches_baseline": true,
+  "checks": [
+    {
+      "command": [
+        "python",
+        "summarize_study.py"
+      ],
+      "returncode": 0,
+      "seconds": 1.3625332999981765,
+      "script_sha256": "f15fd1dd2ae3e56621cbb9e96c276b9b63e348a26e5c5c220f6db69784ab53fc"
+    },
+    {
+      "command": [
+        "python",
+        "make_figures.py"
+      ],
+      "returncode": 0,
+      "seconds": 31.41813469999761,
+      "script_sha256": "f81aed1d2dc6a95bb6366b9af7945db3be597bdb66ef01c85f4178ae5fe1ddbf"
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/edmond/make_supplement_figure.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.269635099997686,
+      "script_sha256": "4231a5fb15bc70288d9fb6ee508c00b03102d429d21fef5633e175100fcfdb45"
+    },
+    {
+      "command": [
+        "python",
+        "make_validation_figure.py"
+      ],
+      "returncode": 0,
+      "seconds": 4.0084290000013425,
+      "script_sha256": "92f3f33c8d75127b2a22d568b05614d84e1c4ebf2fbd8b74f677f152a8e4ed0a"
+    }
+  ]
+}
