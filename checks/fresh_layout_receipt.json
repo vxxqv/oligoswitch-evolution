@@ -1,0 +1,194 @@
+{
+  "deep": true,
+  "passed": true,
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "math",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 4.063588299999537
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "graph_analysis",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 2.619426299999759
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "cohort",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 1.9012008999998216
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "cohort/sasa",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 2.4881368999995175
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "cohort/conservation",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 2.0008323000001837
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "checks",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.24766749999980675
+    },
+    {
+      "command": [
+        "python",
+        "cohort/validate_outputs.py"
+      ],
+      "returncode": 0,
+      "seconds": 10.786376399999426
+    },
+    {
+      "command": [
+        "python",
+        "cohort/validate_outputs.py",
+        "--stratum",
+        "alternate"
+      ],
+      "returncode": 0,
+      "seconds": 6.634663200002251
+    },
+    {
+      "command": [
+        "python",
+        "cohort/conservation/validate_conservation.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.339550599997892
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/analyse_sequences.py"
+      ],
+      "returncode": 0,
+      "seconds": 1.0338957000021765
+    },
+    {
+      "command": [
+        "python",
+        "validation/root_math/input_checks.py"
+      ],
+      "returncode": 0,
+      "seconds": 1.3232335000029707
+    },
+    {
+      "command": [
+        "python",
+        "validation/root_math/independent_checks.py"
+      ],
+      "returncode": 0,
+      "seconds": 26.03190739999991
+    },
+    {
+      "command": [
+        "python",
+        "validation/root_math/continuum_checks.py"
+      ],
+      "returncode": 0,
+      "seconds": 9.421800000000076
+    },
+    {
+      "command": [
+        "python",
+        "checks/check_atlas_smoke.py"
+      ],
+      "returncode": 0,
+      "seconds": 2.904500699998607
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/source_identity.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.9185961000002862
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/analyse_particles.py"
+      ],
+      "returncode": 0,
+      "seconds": 6.469099499998265
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/edmond/verify_events.py"
+      ],
+      "returncode": 0,
+      "seconds": 8.058346100002382
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/edmond/analyse_predictions.py"
+      ],
+      "returncode": 0,
+      "seconds": 4.87724739999976
+    },
+    {
+      "command": [
+        "python",
+        "solution_case/edmond/selected_events.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.571116400002211
+    }
+  ]
+}
