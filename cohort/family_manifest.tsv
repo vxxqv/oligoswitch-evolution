@@ -1,0 +1,43 @@
+distinct_states	eligible_proteins	example_description	family_id	pfam_architecture	retained_proteins	screened_entries	source_species_count	state_counts	superfamily_id
+2	5	D-2-hydroxyacid dehydrogenase	COG0111.1	PF02826	5	14	5	"{""2"": 4, ""4"": 1}"	COG0111
+1	5	D-3-hydroxyaspartate aldolase	COG3616.1	PF01168;PF14031	5	6	5	"{""2"": 5}"	COG3616
+2	5	Peptidyl-prolyl cis-trans isomerase 3	COG0652.1	PF00160	5	13	4	"{""1"": 4, ""2"": 1}"	COG0652
+0	1		COG0791.1		0	16	0	{}	COG0791
+0	2		COG1409.1		0	27	0	{}	COG1409
+2	5	'Carboxyl esterase 2	COG0657.1	PF07859	5	19	4	"{""1"": 2, ""2"": 3}"	COG0657
+0	1		COG0223.1		0	21	0	{}	COG0223
+2	5	uncharacterized protein	COG3832.1	PF08327	5	14	5	"{""1"": 3, ""2"": 2}"	COG3832
+1	3	Glycerol dehydrogenase	COG0371.1	PF00465;PF32295	3	5	3	"{""8"": 3}"	COG0371
+0	0		COG5524.1		0	40	0	{}	COG5524
+1	4	Uncharacterized protein	COG1546.1	PF02464	4	5	4	"{""2"": 4}"	COG1546
+2	5	NADP-dependent malic enzyme	COG0281.1	PF00390;PF03949	5	10	5	"{""2"": 1, ""4"": 4}"	COG0281
+1	5	Thiosulfate sulfurtransferase TUM1	COG2897.1	PF00581;PF00581	5	6	5	"{""1"": 5}"	COG2897
+0	1		COG0491.1		0	83	0	{}	COG0491
+0	1		COG1073.1		0	5	0	{}	COG1073
+1	5	CITRATE SYNTHASE	COG0372.1	PF00285	5	8	5	"{""2"": 5}"	COG0372
+2	5	N-hydroxyarylamine O-acetyltransferase	COG2162.1	PF00797	5	15	5	"{""1"": 4, ""8"": 1}"	COG2162
+3	5	ALPHA, ALPHA-TREHALOSE-PHOSPHATE SYNTHASE	COG0380.1	PF00982	5	8	5	"{""1"": 1, ""2"": 3, ""4"": 1}"	COG0380
+0	1		COG4558.1		0	6	0	{}	COG4558
+0	2		COG3145.1		0	14	0	{}	COG3145
+1	5	Oligoribonuclease	COG1949.1	PF00929	5	7	5	"{""2"": 5}"	COG1949
+1	3	Tryptophan 6-halogenase	COG0665.2	PF04820	3	9	3	"{""2"": 3}"	COG0665
+1	5	Fructose-6-phosphate aldolase 1	COG0176.1	PF00923	5	6	5	"{""10"": 5}"	COG0176
+1	5	DELTA CRYSTALLIN I	COG0165.1	PF14698	5	10	4	"{""4"": 5}"	COG0165
+0	1		COG3757.1		0	6	0	{}	COG3757
+2	5	beta-N-acetylhexosaminidase	COG3525.1	PF02838;PF00728	5	26	5	"{""1"": 3, ""2"": 2}"	COG3525
+2	5	hypothetical protein PH1917	COG0127.1	PF01725	5	6	5	"{""2"": 4, ""4"": 1}"	COG0127
+1	5	Serine protease inhibitor	COG4826.1	PF00079	5	10	4	"{""1"": 5}"	COG4826
+2	5	Peptide methionine sulfoxide reductase msrA	COG0225.1	PF01625	5	9	5	"{""1"": 4, ""2"": 1}"	COG0225
+3	5	CYSTEINE HYDROLASE	COG1335.1	PF00857	5	11	5	"{""2"": 1, ""4"": 3, ""8"": 1}"	COG1335
+1	5	Homoserine dehydrogenase	COG0460.1	PF03447;PF00742	5	11	5	"{""2"": 5}"	COG0460
+2	5	ALCOHOL DEHYDROGENASE	COG1064.1	PF08240;PF00107	5	11	5	"{""2"": 2, ""4"": 3}"	COG1064
+1	5	Uncharacterized protein	COG3631.3	PF12680	5	9	5	"{""2"": 5}"	COG3631
+1	5	GH7 family protein	2C38W.1	PF00840	5	20	5	"{""1"": 5}"	2C38W
+2	5	PUTRESCINE AMINOTRANSFERASE	COG4992.1	PF00202	5	6	5	"{""2"": 4, ""4"": 1}"	COG4992
+2	4	Quinone oxidoreductase	COG0604.1	PF08240;PF13602	4	40	4	"{""1"": 2, ""2"": 2}"	COG0604
+0	1		COG5297.1		0	22	0	{}	COG5297
+4	5	'Probable nicotinate-nucleotide adenylyltransferase	COG1057.1	PF01467	5	5	5	"{""1"": 1, ""2"": 1, ""3"": 1, ""4"": 2}"	COG1057
+1	5	Nickel-binding periplasmic protein	COG0747.1	PF00496	5	20	5	"{""1"": 5}"	COG0747
+1	5	Protein degV	COG1307.1	PF02645	5	8	4	"{""1"": 5}"	COG1307
+0	2		COG3203.1		0	7	0	{}	COG3203
+0	5		COG3693.1		0	7	0	{}	COG3693
