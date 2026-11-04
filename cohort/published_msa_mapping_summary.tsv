@@ -1,0 +1,145 @@
+alignment_score	canonical_accession	canonical_coverage	canonical_length	family_id	identity_on_mapped_positions	mapped_positions	msa_columns	msa_path	msa_sha256	multiple_optimal_alignments	pdb_id	scoring_normalized_unknown_residues	source_length	source_protein_id	status	strict_mapping_eligible
+	Q2VEQ7	1.0	308	COG0111.1	1.0	308	700	atlas_source\code\aln_nLB3\COG0111.1\mafft-dash.aln	6b397dd8b93e731660bc4a497ef1757c3f8f411ad433d3dd3fe089710482c2ce	False	8QZB	False	308	DDH_HALMT	mapped	True
+	A7IIH0	1.0	319	COG0111.1	1.0	319	700	atlas_source\code\aln_nLB3\COG0111.1\mafft-dash.aln	6b397dd8b93e731660bc4a497ef1757c3f8f411ad433d3dd3fe089710482c2ce	False	4XA8	False	319	A7IIH0_XANP2	mapped	True
+	Q92T34	1.0	319	COG0111.1	1.0	319	700	atlas_source\code\aln_nLB3\COG0111.1\mafft-dash.aln	6b397dd8b93e731660bc4a497ef1757c3f8f411ad433d3dd3fe089710482c2ce	False	4Z0P	False	319	Q92T34_RHIME	mapped	True
+	Q2K273	1.0	343	COG0111.1	1.0	343	700	atlas_source\code\aln_nLB3\COG0111.1\mafft-dash.aln	6b397dd8b93e731660bc4a497ef1757c3f8f411ad433d3dd3fe089710482c2ce	False	4HY3	False	343	Q2K273_RHIEC	mapped	True
+	P75913	1.0	312	COG0111.1	1.0	312	700	atlas_source\code\aln_nLB3\COG0111.1\mafft-dash.aln	6b397dd8b93e731660bc4a497ef1757c3f8f411ad433d3dd3fe089710482c2ce	False	7JQH	False	312	GHRA_ECOLI	mapped	True
+	A1B8Z1			COG3616.1							6QKB			BHCC_PARDP	published_alignment_or_tip_absent	
+	A0A8V1ABE9			COG3616.1							3ANU			DSD1_CHICK	published_alignment_or_tip_absent	
+	Q5QX87			COG3616.1							3LLX			Q5QX87_IDILO	published_alignment_or_tip_absent	
+	Q145Q0			COG3616.1							3GWQ			Q145Q0_PARXL	published_alignment_or_tip_absent	
+	A0A0D6JKM4			COG3616.1							7DIB			A0A0D6JKM4_9HYPH	published_alignment_or_tip_absent	
+	P52011	1.0	173	COG0652.1	1.0	173	717	atlas_source\code\aln_nLB3\COG0652.1\mafft-dash.aln	1705727cd83ee95cba7c1ed8b56530f0fde058d6b6e97c8edf0d91615fb18654	False	2IGV	False	173	CYP3_CAEEL	mapped	True
+1392.0	C6XJ17	0.9215017064846417	293	COG0652.1	1.0	270	717	atlas_source\code\aln_nLB3\COG0652.1\mafft-dash.aln	1705727cd83ee95cba7c1ed8b56530f0fde058d6b6e97c8edf0d91615fb18654	False	5EX2	False	270	C6XJ17_HIRBI	mapped	True
+	P26882	1.0	370	COG0652.1	1.0	370	717	atlas_source\code\aln_nLB3\COG0652.1\mafft-dash.aln	1705727cd83ee95cba7c1ed8b56530f0fde058d6b6e97c8edf0d91615fb18654	False	1IHG	False	370	PPID_BOVIN	mapped	True
+	P17742	1.0	164	COG0652.1	1.0	164	717	atlas_source\code\aln_nLB3\COG0652.1\mafft-dash.aln	1705727cd83ee95cba7c1ed8b56530f0fde058d6b6e97c8edf0d91615fb18654	False	6FK1	False	164	PPIA_MOUSE	mapped	True
+1467.0	C6XII3	0.9366666666666666	300	COG0652.1	1.0	281	717	atlas_source\code\aln_nLB3\COG0652.1\mafft-dash.aln	1705727cd83ee95cba7c1ed8b56530f0fde058d6b6e97c8edf0d91615fb18654	False	5EX1	False	281	C6XII3_HIRBI	mapped	True
+1687.5	D5GA36	0.9481268011527377	347	COG0657.1	1.0	329	953	atlas_source\code\aln_nLB3\COG0657.1\mafft-dash.aln	0e83e2c22a20e1fa2c8262dcbac181931006bc71263f8219cea6c7bfc8a9057c	False	5MIF	False	329	D5GA36_TUBMM	mapped	True
+	A0A2P1GIW2	1.0	330	COG0657.1	1.0	330	953	atlas_source\code\aln_nLB3\COG0657.1\mafft-dash.aln	0e83e2c22a20e1fa2c8262dcbac181931006bc71263f8219cea6c7bfc8a9057c	False	6RT8	False	330	CS_CATRO	mapped	True
+	A0A172UPQ1	1.0	309	COG0657.1	1.0	309	953	atlas_source\code\aln_nLB3\COG0657.1\mafft-dash.aln	0e83e2c22a20e1fa2c8262dcbac181931006bc71263f8219cea6c7bfc8a9057c	False	6K34	False	309	A0A172UPQ1_9MYCO	mapped	True
+	Q9LVB8	1.0	327	COG0657.1	1.0	327	953	atlas_source\code\aln_nLB3\COG0657.1\mafft-dash.aln	0e83e2c22a20e1fa2c8262dcbac181931006bc71263f8219cea6c7bfc8a9057c	False	8VCE	False	327	CXE20_ARATH	mapped	True
+	A0A2P1GIW3	1.0	320	COG0657.1	1.0	320	953	atlas_source\code\aln_nLB3\COG0657.1\mafft-dash.aln	0e83e2c22a20e1fa2c8262dcbac181931006bc71263f8219cea6c7bfc8a9057c	False	6RS4	False	320	TS_CATRO	mapped	True
+	Q49US3	1.0	134	COG3832.1	1.0	134	224	atlas_source\code\aln_nLB3\COG3832.1\mafft-dash.aln	a519656af4db4ca62d24c07d0f3de4dada5483b6fe3b1a91000b030ff0d0f6f2	False	3Q6A	False	134	Q49US3_STAS1	mapped	True
+	A0R731	1.0	161	COG3832.1	1.0	161	224	atlas_source\code\aln_nLB3\COG3832.1\mafft-dash.aln	a519656af4db4ca62d24c07d0f3de4dada5483b6fe3b1a91000b030ff0d0f6f2	False	3UID	False	161	A0R731_MYCS2	mapped	True
+	Q3J4M4	1.0	156	COG3832.1	1.0	156	224	atlas_source\code\aln_nLB3\COG3832.1\mafft-dash.aln	a519656af4db4ca62d24c07d0f3de4dada5483b6fe3b1a91000b030ff0d0f6f2	False	3PU2	False	156	Q3J4M4_CERS4	mapped	True
+	A0A0H2Z732	1.0	157	COG3832.1	1.0	157	224	atlas_source\code\aln_nLB3\COG3832.1\mafft-dash.aln	a519656af4db4ca62d24c07d0f3de4dada5483b6fe3b1a91000b030ff0d0f6f2	False	8ES5	False	157	A0A0H2Z732_PSEAB	mapped	True
+	Q5LN61	1.0	144	COG3832.1	1.0	144	224	atlas_source\code\aln_nLB3\COG3832.1\mafft-dash.aln	a519656af4db4ca62d24c07d0f3de4dada5483b6fe3b1a91000b030ff0d0f6f2	False	3ELI	False	144	Q5LN61_RUEPO	mapped	True
+	A6TGD6			COG0371.1							8K1G			A6TGD6_KLEP7	published_alignment_or_tip_absent	
+	P0A9S5			COG0371.1							8X6M			GLDA_ECOLI	published_alignment_or_tip_absent	
+	O13702			COG0371.1							1TA9			GLD1_SCHPO	published_alignment_or_tip_absent	
+	Q8XB29			COG1546.1							5KOL			Q8XB29_ECO57	published_alignment_or_tip_absent	
+	A6T8V7			COG1546.1							5V01			A6T8V7_KLEP7	published_alignment_or_tip_absent	
+	A9CJ26			COG1546.1							2A9S			A9CJ26_AGRFC	published_alignment_or_tip_absent	
+	A0A0H3CM13			COG1546.1							5VU3			A0A0H3CM13_ENTCC	published_alignment_or_tip_absent	
+	P48163	1.0	572	COG0281.1	1.0	572	736	atlas_source\code\aln_nLB3\COG0281.1\mafft-dash.aln	9e7bd22f6942b13e3ed17ae3f7e5a9b6c5c205df9dd3aac518a74f4d38f29dd1	False	9Y3A	False	572	MAOX_HUMAN	mapped	True
+3145.5	P27443	0.9409020217729394	643	COG0281.1	1.0	605	736	atlas_source\code\aln_nLB3\COG0281.1\mafft-dash.aln	9e7bd22f6942b13e3ed17ae3f7e5a9b6c5c205df9dd3aac518a74f4d38f29dd1	False	1O0S	False	605	MAOM_ASCSU	mapped	True
+	Q9WZ12	1.0	376	COG0281.1	1.0	376	736	atlas_source\code\aln_nLB3\COG0281.1\mafft-dash.aln	9e7bd22f6942b13e3ed17ae3f7e5a9b6c5c205df9dd3aac518a74f4d38f29dd1	False	2HAE	False	376	Q9WZ12_THEMA	mapped	True
+2925.5	P16243	0.9025157232704403	636	COG0281.1	1.0	574	736	atlas_source\code\aln_nLB3\COG0281.1\mafft-dash.aln	9e7bd22f6942b13e3ed17ae3f7e5a9b6c5c205df9dd3aac518a74f4d38f29dd1	True	5OU5	False	574	MAOC_MAIZE	mapped	False
+	Q2NK75	1.0	390	COG0281.1	1.0	390	736	atlas_source\code\aln_nLB3\COG0281.1\mafft-dash.aln	9e7bd22f6942b13e3ed17ae3f7e5a9b6c5c205df9dd3aac518a74f4d38f29dd1	False	5CEE	False	390	Q2NK75_AYWBP	mapped	True
+	Q08686	1.0	304	COG2897.1	1.0	304	460	atlas_source\code\aln_nLB3\COG2897.1\mafft-dash.aln	a7a785a3358fd0df9ed0aa854b8f47885687c7e37c147a792e951b45fc66e4e6	False	3UTN	False	304	THTR_YEAST	mapped	True
+	P9WHF9	1.0	277	COG2897.1	1.0	277	460	atlas_source\code\aln_nLB3\COG2897.1\mafft-dash.aln	a7a785a3358fd0df9ed0aa854b8f47885687c7e37c147a792e951b45fc66e4e6	False	3AAY	False	277	THTR_MYCTU	mapped	True
+2197.0	P78067	0.9471264367816092	435	COG2897.1	1.0	412	460	atlas_source\code\aln_nLB3\COG2897.1\mafft-dash.aln	a7a785a3358fd0df9ed0aa854b8f47885687c7e37c147a792e951b45fc66e4e6	False	2WLR	False	412	YNJE_ECOLI	mapped	True
+	P25325	1.0	297	COG2897.1	1.0	297	460	atlas_source\code\aln_nLB3\COG2897.1\mafft-dash.aln	a7a785a3358fd0df9ed0aa854b8f47885687c7e37c147a792e951b45fc66e4e6	False	4JGT	False	297	THTM_HUMAN	mapped	True
+	Q5SJI0	1.0	285	COG2897.1	1.0	285	460	atlas_source\code\aln_nLB3\COG2897.1\mafft-dash.aln	a7a785a3358fd0df9ed0aa854b8f47885687c7e37c147a792e951b45fc66e4e6	False	1UAR	False	285	Q5SJI0_THET8	mapped	True
+	Q5SIM6	1.0	377	COG0372.1	1.0	377	521	atlas_source\code\aln_nLB3\COG0372.1\mafft-dash.aln	4b6fd4db69f88e7267d3dc2955e3b3cb961e041a77c2e7136e8a57a987ace278	False	1IOM	False	377	Q5SIM6_THET8	mapped	True
+2248.0	P00890	0.9227557411273486	479	COG0372.1	1.0	442	521	atlas_source\code\aln_nLB3\COG0372.1\mafft-dash.aln	4b6fd4db69f88e7267d3dc2955e3b3cb961e041a77c2e7136e8a57a987ace278	False	8GQZ	False	442	CISY1_YEAST	mapped	True
+	O34002	1.0	379	COG0372.1	1.0	379	521	atlas_source\code\aln_nLB3\COG0372.1\mafft-dash.aln	4b6fd4db69f88e7267d3dc2955e3b3cb961e041a77c2e7136e8a57a987ace278	False	1A59	False	379	PRPC_ABDS2	mapped	True
+	P80148	1.0	377	COG0372.1	1.0	377	521	atlas_source\code\aln_nLB3\COG0372.1\mafft-dash.aln	4b6fd4db69f88e7267d3dc2955e3b3cb961e041a77c2e7136e8a57a987ace278	False	1O7X	False	377	CISY_SACS2	mapped	True
+2278.0	P00889	0.9418103448275862	464	COG0372.1	1.0	437	521	atlas_source\code\aln_nLB3\COG0372.1\mafft-dash.aln	4b6fd4db69f88e7267d3dc2955e3b3cb961e041a77c2e7136e8a57a987ace278	False	5UQS	False	437	CISY_PIG	mapped	True
+	Q81AS3	1.0	263	COG2162.1	1.0	263	344	atlas_source\code\aln_nLB3\COG2162.1\mafft-dash.aln	b056d9abfbf6951f1a942ea142fbc5b8b4e6548ba2c2aad316fba64e062106ab	False	4DMO	False	263	Q81AS3_BACCR	mapped	True
+	Q00267	1.0	281	COG2162.1	1.0	281	344	atlas_source\code\aln_nLB3\COG2162.1\mafft-dash.aln	b056d9abfbf6951f1a942ea142fbc5b8b4e6548ba2c2aad316fba64e062106ab	False	1E2T	False	281	NHOA_SALTY	mapped	True
+	O86309	1.0	275	COG2162.1	1.0	275	344	atlas_source\code\aln_nLB3\COG2162.1\mafft-dash.aln	b056d9abfbf6951f1a942ea142fbc5b8b4e6548ba2c2aad316fba64e062106ab	False	1GX3	False	275	NAT_MYCSM	mapped	True
+	Q9HUY3	1.0	279	COG2162.1	1.0	279	344	atlas_source\code\aln_nLB3\COG2162.1\mafft-dash.aln	b056d9abfbf6951f1a942ea142fbc5b8b4e6548ba2c2aad316fba64e062106ab	False	1W4T	False	279	Q9HUY3_PSEAE	mapped	True
+	B2HIZ6	1.0	280	COG2162.1	1.0	280	344	atlas_source\code\aln_nLB3\COG2162.1\mafft-dash.aln	b056d9abfbf6951f1a942ea142fbc5b8b4e6548ba2c2aad316fba64e062106ab	False	4C5P	False	280	B2HIZ6_MYCMM	mapped	True
+	P31677			COG0380.1							1UQU			OTSA_ECOLI	published_alignment_or_tip_absent	
+	A0A0H3KGN3			COG0380.1							5UOF			A0A0H3KGN3_BURM1	published_alignment_or_tip_absent	
+	Q15JG1			COG0380.1							3T5T			VLDE_STRHL	published_alignment_or_tip_absent	
+	Q13W28			COG0380.1							5V0T			Q13W28_PARXL	published_alignment_or_tip_absent	
+	F2RH01			COG0380.1							5LQD			F2RH01_STRVP	published_alignment_or_tip_absent	
+	Q47VZ4			COG1949.1							6A4F			ORN_COLP3	published_alignment_or_tip_absent	
+	P0A784			COG1949.1							2IGI			ORN_ECOLI	published_alignment_or_tip_absent	
+	Q9KV17			COG1949.1							7V5H			ORN_VIBCH	published_alignment_or_tip_absent	
+	A0R1E6			COG1949.1							7WIK			A0R1E6_MYCS2	published_alignment_or_tip_absent	
+	P57665			COG1949.1							7V9Z			ORN_PSEAE	published_alignment_or_tip_absent	
+	A1E280			COG0665.2							7CU1			TRP6H_STRAO	published_alignment_or_tip_absent	
+	P95480			COG0665.2							2AQJ			TRP7H_PSEFL	published_alignment_or_tip_absent	
+	Q8KHZ8			COG0665.2							2E4G			TRP7H_LENAE	published_alignment_or_tip_absent	
+	P78055	1.0	220	COG0176.1	1.0	220	418	atlas_source\code\aln_nLB3\COG0176.1\mafft-dash.aln	9d9ce285ec340cbcbb26d18f3b7a7cef86f218f5c097fbcf1759a1a966a1c967	False	1L6W	False	220	FSAA_ECOLI	mapped	True
+	Q5SJE8	1.0	223	COG0176.1	1.0	223	418	atlas_source\code\aln_nLB3\COG0176.1\mafft-dash.aln	9d9ce285ec340cbcbb26d18f3b7a7cef86f218f5c097fbcf1759a1a966a1c967	False	9UI2	False	223	TAL_THET8	mapped	True
+	P19669	1.0	212	COG0176.1	1.0	212	418	atlas_source\code\aln_nLB3\COG0176.1\mafft-dash.aln	9d9ce285ec340cbcbb26d18f3b7a7cef86f218f5c097fbcf1759a1a966a1c967	False	3R8R	False	212	TAL_BACSU	mapped	True
+	D5E1T2	1.0	226	COG0176.1	1.0	226	418	atlas_source\code\aln_nLB3\COG0176.1\mafft-dash.aln	9d9ce285ec340cbcbb26d18f3b7a7cef86f218f5c097fbcf1759a1a966a1c967	False	8BC2	False	226	SFTAL_PRIM1	mapped	True
+	Q9WYD1	1.0	218	COG0176.1	1.0	218	418	atlas_source\code\aln_nLB3\COG0176.1\mafft-dash.aln	9d9ce285ec340cbcbb26d18f3b7a7cef86f218f5c097fbcf1759a1a966a1c967	False	1VPX	False	218	TAL_THEMA	mapped	True
+	P24057	1.0	466	COG0165.1	1.0	466	523	atlas_source\code\aln_nLB3\COG0165.1\mafft-dash.aln	59fa90b968b2e7663af57d0d63b0ce2c5b95d1bd030e932958fc691b237f92de	False	1HY0	False	466	ARLY1_ANAPL	mapped	True
+	P24058	1.0	468	COG0165.1	1.0	468	523	atlas_source\code\aln_nLB3\COG0165.1\mafft-dash.aln	59fa90b968b2e7663af57d0d63b0ce2c5b95d1bd030e932958fc691b237f92de	False	1HY1	False	468	ARLY2_ANAPL	mapped	True
+	Q5SLL0	1.0	462	COG0165.1	1.0	462	523	atlas_source\code\aln_nLB3\COG0165.1\mafft-dash.aln	59fa90b968b2e7663af57d0d63b0ce2c5b95d1bd030e932958fc691b237f92de	False	2E9F	False	462	ARLY_THET8	mapped	True
+	P9WPY7	1.0	470	COG0165.1	1.0	470	523	atlas_source\code\aln_nLB3\COG0165.1\mafft-dash.aln	59fa90b968b2e7663af57d0d63b0ce2c5b95d1bd030e932958fc691b237f92de	False	6IG5	False	470	ARLY_MYCTU	mapped	True
+	P33110	1.0	466	COG0165.1	1.0	466	523	atlas_source\code\aln_nLB3\COG0165.1\mafft-dash.aln	59fa90b968b2e7663af57d0d63b0ce2c5b95d1bd030e932958fc691b237f92de	False	1XWO	False	466	ARLY_ANSAN	mapped	True
+	D1JST6	1.0	518	COG3525.1	1.0	518	1287	atlas_source\code\aln_nLB3\COG3525.1\mafft-dash.aln	c4f6a76d4954ce0f12f00505c88af88a6a929bcbd6e2c54ae35d1b45709dc463	False	4PYS	False	518	D1JST6_BACFN	mapped	True
+2657.5	Q9L068	0.9364485981308411	535	COG3525.1	1.0	501	1287	atlas_source\code\aln_nLB3\COG3525.1\mafft-dash.aln	c4f6a76d4954ce0f12f00505c88af88a6a929bcbd6e2c54ae35d1b45709dc463	False	4C7D	False	501	Q9L068_STRCO	mapped	True
+	A5FB64	1.0	688	COG3525.1	1.0	688	1287	atlas_source\code\aln_nLB3\COG3525.1\mafft-dash.aln	c4f6a76d4954ce0f12f00505c88af88a6a929bcbd6e2c54ae35d1b45709dc463	False	6YHH	False	688	A5FB64_FLAJ1	mapped	True
+2548.0	B2UP57	0.9574036511156186	493	COG3525.1	1.0	472	1287	atlas_source\code\aln_nLB3\COG3525.1\mafft-dash.aln	c4f6a76d4954ce0f12f00505c88af88a6a929bcbd6e2c54ae35d1b45709dc463	False	6JEB	False	472	H2018_AKKM8	mapped	True
+	A1RBZ5	1.0	540	COG3525.1	1.0	540	1287	atlas_source\code\aln_nLB3\COG3525.1\mafft-dash.aln	c4f6a76d4954ce0f12f00505c88af88a6a929bcbd6e2c54ae35d1b45709dc463	False	3RCN	False	540	A1RBZ5_PAEAT	mapped	True
+	O59580			COG0127.1							1V7R			IXTPA_PYRHO	published_alignment_or_tip_absent	
+	B1MLZ4			COG0127.1							6WWD			IXTPA_MYCA9	published_alignment_or_tip_absent	
+	Q83FA3			COG0127.1							3TQU			IXTPA_COXBU	published_alignment_or_tip_absent	
+	Q57679			COG0127.1							1B78			IXTPA_METJA	published_alignment_or_tip_absent	
+	P99094			COG0127.1							4BNQ			IXTPA_STAAN	published_alignment_or_tip_absent	
+	Q8R9P5	1.0	423	COG4826.1	1.0	423	585	atlas_source\code\aln_nLB3\COG4826.1\mafft-dash.aln	854c2c240ef8b7429000db3052f177ac032d20752cbcb1d58e8b9ffc28ec162c	False	2PEF	False	423	Q8R9P5_CALS4	mapped	True
+2093.5	P29622	0.9531615925058547	427	COG4826.1	1.0	407	585	atlas_source\code\aln_nLB3\COG4826.1\mafft-dash.aln	854c2c240ef8b7429000db3052f177ac032d20752cbcb1d58e8b9ffc28ec162c	False	6F02	False	407	KAIN_HUMAN	mapped	True
+1906.5	P22777	0.945273631840796	402	COG4826.1	1.0	380	585	atlas_source\code\aln_nLB3\COG4826.1\mafft-dash.aln	854c2c240ef8b7429000db3052f177ac032d20752cbcb1d58e8b9ffc28ec162c	False	3LW2	False	380	PAI1_MOUSE	mapped	True
+	P29508	1.0	390	COG4826.1	1.0	390	585	atlas_source\code\aln_nLB3\COG4826.1\mafft-dash.aln	854c2c240ef8b7429000db3052f177ac032d20752cbcb1d58e8b9ffc28ec162c	False	4ZK3	False	390	SPB3_HUMAN	mapped	True
+1996.0	Q7QIJ8	0.9486552567237164	409	COG4826.1	1.0	388	585	atlas_source\code\aln_nLB3\COG4826.1\mafft-dash.aln	854c2c240ef8b7429000db3052f177ac032d20752cbcb1d58e8b9ffc28ec162c	False	3PZF	False	388	SP2_ANOGA	mapped	True
+	P9WJM5			COG0225.1							1NWA			MSRA_MYCTU	published_alignment_or_tip_absent	
+	Q92Y45			COG0225.1							4GWB			MSRA3_RHIME	published_alignment_or_tip_absent	
+	Q6NEL2			COG0225.1							4D7L			MSRA_CORDI	published_alignment_or_tip_absent	
+	Q9D6Y7			COG0225.1							44ND			MSRA_MOUSE	published_alignment_or_tip_absent	
+	P54149			COG0225.1							1FVA			MSRA_BOVIN	published_alignment_or_tip_absent	
+	Q48J46	1.0	252	COG1335.1	1.0	252	410	atlas_source\code\aln_nLB3\COG1335.1\mafft-dash.aln	c2cefe6cd42be9ce73315c073c0bd76cbc8ac79f304228a1007ce4b84977cda0	False	3IRV	False	252	Q48J46_PSE14	mapped	True
+	P21367	1.0	208	COG1335.1	1.0	208	410	atlas_source\code\aln_nLB3\COG1335.1\mafft-dash.aln	c2cefe6cd42be9ce73315c073c0bd76cbc8ac79f304228a1007ce4b84977cda0	False	1YAC	False	208	YCAC_ECOLI	mapped	True
+	A0A0H3LKK8	1.0	205	COG1335.1	1.0	205	410	atlas_source\code\aln_nLB3\COG1335.1\mafft-dash.aln	c2cefe6cd42be9ce73315c073c0bd76cbc8ac79f304228a1007ce4b84977cda0	False	3UAO	False	205	A0A0H3LKK8_BORBR	mapped	True
+	Q1M7F4	1.0	233	COG1335.1	1.0	233	410	atlas_source\code\aln_nLB3\COG1335.1\mafft-dash.aln	c2cefe6cd42be9ce73315c073c0bd76cbc8ac79f304228a1007ce4b84977cda0	False	6AZN	False	233	BIUH_RHIJ3	mapped	True
+	A0A0H2UR34	1.0	191	COG1335.1	1.0	191	410	atlas_source\code\aln_nLB3\COG1335.1\mafft-dash.aln	c2cefe6cd42be9ce73315c073c0bd76cbc8ac79f304228a1007ce4b84977cda0	False	3O91	False	191	A0A0H2UR34_STRPN	mapped	True
+	Q5SL04			COG0460.1							2EJW			Q5SL04_THET8	published_alignment_or_tip_absent	
+	O29327			COG0460.1							3DO5			O29327_ARCFU	published_alignment_or_tip_absent	
+	Q9HIZ7			COG0460.1							3ING			Q9HIZ7_THEAC	published_alignment_or_tip_absent	
+	Q97BR6			COG0460.1							3C8M			Q97BR6_THEVO	published_alignment_or_tip_absent	
+	O58802			COG0460.1							4XB1			DHOM_PYRHO	published_alignment_or_tip_absent	
+	Q9Y9P9	1.0	344	COG1064.1	1.0	344	461	atlas_source\code\aln_nLB3\COG1064.1\mafft-dash.aln	04390818e021711fba4af46a847abf74c4bdc026a8ae7ed13ad7553d1fefbc1b	False	1H2B	False	344	Q9Y9P9_AERPE	mapped	True
+	Q96XE0	1.0	347	COG1064.1	1.0	347	461	atlas_source\code\aln_nLB3\COG1064.1\mafft-dash.aln	04390818e021711fba4af46a847abf74c4bdc026a8ae7ed13ad7553d1fefbc1b	False	2EER	False	347	ADH_SULTO	mapped	True
+	Q8GIX7	1.0	338	COG1064.1	1.0	338	461	atlas_source\code\aln_nLB3\COG1064.1\mafft-dash.aln	04390818e021711fba4af46a847abf74c4bdc026a8ae7ed13ad7553d1fefbc1b	False	4Z6K	False	338	ADH_MORSE	mapped	True
+	O87871	1.0	368	COG1064.1	1.0	368	461	atlas_source\code\aln_nLB3\COG1064.1\mafft-dash.aln	04390818e021711fba4af46a847abf74c4bdc026a8ae7ed13ad7553d1fefbc1b	False	7QUY	False	368	HAD_THAAR	mapped	True
+	A0A1B1FHP3	1.0	365	COG1064.1	1.0	365	461	atlas_source\code\aln_nLB3\COG1064.1\mafft-dash.aln	04390818e021711fba4af46a847abf74c4bdc026a8ae7ed13ad7553d1fefbc1b	False	8B27	False	365	DPAS_CATRO	mapped	True
+	D2Q2I7	1.0	136	COG3631.3	1.0	136	234	atlas_source\code\aln_nLB3\COG3631.3\mafft-dash.aln	ee3750f578419f03f1d48f52b2d4fe8f63539b8f32e6bbd04e6e6e46ec898f8b	False	4LMI	False	136	D2Q2I7_KRIFD	mapped	True
+	Q63P16	1.0	131	COG3631.3	1.0	131	234	atlas_source\code\aln_nLB3\COG3631.3\mafft-dash.aln	ee3750f578419f03f1d48f52b2d4fe8f63539b8f32e6bbd04e6e6e46ec898f8b	False	3EBT	False	131	Q63P16_BURPS	mapped	True
+	K5BJ73	1.0	123	COG3631.3	1.0	123	234	atlas_source\code\aln_nLB3\COG3631.3\mafft-dash.aln	ee3750f578419f03f1d48f52b2d4fe8f63539b8f32e6bbd04e6e6e46ec898f8b	False	6P3L	False	123	K5BJ73_MYCHD	mapped	True
+	V5XH97	1.0	145	COG3631.3	1.0	145	234	atlas_source\code\aln_nLB3\COG3631.3\mafft-dash.aln	ee3750f578419f03f1d48f52b2d4fe8f63539b8f32e6bbd04e6e6e46ec898f8b	False	5Z3R	False	145	V5XH97_MYCNE	mapped	True
+	A2SL15	1.0	155	COG3631.3	1.0	155	234	atlas_source\code\aln_nLB3\COG3631.3\mafft-dash.aln	ee3750f578419f03f1d48f52b2d4fe8f63539b8f32e6bbd04e6e6e46ec898f8b	False	3G16	False	155	A2SL15_METPP	mapped	True
+2363.0	D4HRL0	0.9620535714285714	448	2C38W.1	1.0	431	570	atlas_source\code\aln_nLB3\2C38W.1\mafft-dash.aln	f294d3f578ff181fcec7a5233a484ed2d631a2ddecefc319738ac0e535f8435b	False	4IPM	False	431	GH7B_LIMQU	mapped	True
+2726.0	G0RVK1	0.9669260700389105	514	2C38W.1	1.0	497	570	atlas_source\code\aln_nLB3\2C38W.1\mafft-dash.aln	f294d3f578ff181fcec7a5233a484ed2d631a2ddecefc319738ac0e535f8435b	False	5TC9	False	497	G0RVK1_HYPJQ	mapped	True
+2786.5	P15828	0.9657142857142857	525	2C38W.1	1.0	507	570	atlas_source\code\aln_nLB3\2C38W.1\mafft-dash.aln	f294d3f578ff181fcec7a5233a484ed2d631a2ddecefc319738ac0e535f8435b	False	4CSI	False	507	GUX1_HUMIN	mapped	True
+2452.0	E9G5J5	0.959051724137931	464	2C38W.1	1.0	445	570	atlas_source\code\aln_nLB3\2C38W.1\mafft-dash.aln	f294d3f578ff181fcec7a5233a484ed2d631a2ddecefc319738ac0e535f8435b	False	4XNN	False	445	E9G5J5_DAPPU	mapped	True
+2368.0	Q55FE6	0.9584245076586433	457	2C38W.1	1.0	438	570	atlas_source\code\aln_nLB3\2C38W.1\mafft-dash.aln	f294d3f578ff181fcec7a5233a484ed2d631a2ddecefc319738ac0e535f8435b	False	4ZZQ	False	438	Q55FE6_DICDI	mapped	True
+	P42588	1.0	459	COG4992.1	1.0	459	925	atlas_source\code\aln_nLB3\COG4992.1\mafft-dash.aln	1dfcc78411d8d2d0c993a2503cfa1696d84624efefec265b5e4584922df76881	False	4UOX	False	459	PAT_ECOLI	mapped	True
+2152.0	P04181	0.9430523917995444	439	COG4992.1	1.0	414	925	atlas_source\code\aln_nLB3\COG4992.1\mafft-dash.aln	1dfcc78411d8d2d0c993a2503cfa1696d84624efefec265b5e4584922df76881	False	12AV	False	414	OAT_HUMAN	mapped	True
+	O66442	1.0	376	COG4992.1	1.0	376	925	atlas_source\code\aln_nLB3\COG4992.1\mafft-dash.aln	1dfcc78411d8d2d0c993a2503cfa1696d84624efefec265b5e4584922df76881	False	2EH6	False	376	ARGD_AQUAE	mapped	True
+	Q7RT90	1.0	414	COG4992.1	1.0	414	925	atlas_source\code\aln_nLB3\COG4992.1\mafft-dash.aln	1dfcc78411d8d2d0c993a2503cfa1696d84624efefec265b5e4584922df76881	False	1Z7D	False	414	OAT_PLAYO	mapped	True
+	Q9PIR7	1.0	393	COG4992.1	1.0	393	925	atlas_source\code\aln_nLB3\COG4992.1\mafft-dash.aln	1dfcc78411d8d2d0c993a2503cfa1696d84624efefec265b5e4584922df76881	False	3NX3	False	393	ARGD_CAMJE	mapped	True
+	Q83CT0	1.0	318	COG0604.1	1.0	318	676	atlas_source\code\aln_nLB3\COG0604.1\mafft-dash.aln	7b50079994874bc244e29616c1a7656060d58d2eabd46f4db9fafc3c6102d54c	False	3TQH	False	318	Q83CT0_COXBU	mapped	True
+1843.5	Q8WWV3	0.898989898989899	396	COG0604.1	1.0	356	676	atlas_source\code\aln_nLB3\COG0604.1\mafft-dash.aln	7b50079994874bc244e29616c1a7656060d58d2eabd46f4db9fafc3c6102d54c	False	2VN8	False	356	RT4I1_HUMAN	mapped	True
+	Q9SV68	1.0	329	COG0604.1	1.0	329	676	atlas_source\code\aln_nLB3\COG0604.1\mafft-dash.aln	7b50079994874bc244e29616c1a7656060d58d2eabd46f4db9fafc3c6102d54c	False	5A3V	False	329	QORH_ARATH	mapped	True
+	Q2JZD9	1.0	341	COG0604.1	1.0	341	676	atlas_source\code\aln_nLB3\COG0604.1\mafft-dash.aln	7b50079994874bc244e29616c1a7656060d58d2eabd46f4db9fafc3c6102d54c	False	4DVJ	False	341	Q2JZD9_RHIEC	mapped	True
+	Q9HX21	1.0	214	COG1057.1	1.0	214	319	atlas_source\code\aln_nLB3\COG1057.1\mafft-dash.aln	5a90ee8fddb73aeae7e27662cf90a79f877fcbe7a7a23c4167dfbec68f950ac7	False	1YUM	False	214	NADD_PSEAE	mapped	True
+	Q96T66	1.0	252	COG1057.1	1.0	252	319	atlas_source\code\aln_nLB3\COG1057.1\mafft-dash.aln	5a90ee8fddb73aeae7e27662cf90a79f877fcbe7a7a23c4167dfbec68f950ac7	False	1NUP	False	252	NMNA3_HUMAN	mapped	True
+	C3L5T6	1.0	189	COG1057.1	1.0	189	319	atlas_source\code\aln_nLB3\COG1057.1\mafft-dash.aln	5a90ee8fddb73aeae7e27662cf90a79f877fcbe7a7a23c4167dfbec68f950ac7	False	2QTR	False	189	NADD_BACAC	mapped	True
+	P0A752	1.0	213	COG1057.1	1.0	213	319	atlas_source\code\aln_nLB3\COG1057.1\mafft-dash.aln	5a90ee8fddb73aeae7e27662cf90a79f877fcbe7a7a23c4167dfbec68f950ac7	False	1K4M	False	213	NADD_ECOLI	mapped	True
+	P9WJJ5	1.0	214	COG1057.1	1.0	214	319	atlas_source\code\aln_nLB3\COG1057.1\mafft-dash.aln	5a90ee8fddb73aeae7e27662cf90a79f877fcbe7a7a23c4167dfbec68f950ac7	False	4X0E	False	214	NADD_MYCTU	mapped	True
+2602.5	P33590	0.9580152671755725	524	COG0747.1	1.0	502	930	atlas_source\code\aln_nLB3\COG0747.1\mafft-dash.aln	5a7d540c3b1c087a4735b9fb8dfd13a01937cf8bcb6adf3eae3bf92433e1773f	False	5ON8	False	502	NIKA_ECOLI	mapped	True
+3439.5	Q9WXR2	0.9666666666666667	660	COG0747.1	1.0	638	930	atlas_source\code\aln_nLB3\COG0747.1\mafft-dash.aln	5a7d540c3b1c087a4735b9fb8dfd13a01937cf8bcb6adf3eae3bf92433e1773f	False	5IPW	False	638	Q9WXR2_THEMA	mapped	True
+2622.5	B9JXG4	0.9539347408829175	521	COG0747.1	1.0	497	930	atlas_source\code\aln_nLB3\COG0747.1\mafft-dash.aln	5a7d540c3b1c087a4735b9fb8dfd13a01937cf8bcb6adf3eae3bf92433e1773f	False	8CI6	False	497	B9JXG4_ALLAM	mapped	True
+2637.5	C6PRH6	0.9581749049429658	526	COG0747.1	1.0	504	930	atlas_source\code\aln_nLB3\COG0747.1\mafft-dash.aln	5a7d540c3b1c087a4735b9fb8dfd13a01937cf8bcb6adf3eae3bf92433e1773f	False	8EFZ	False	504	C6PRH6_9CLOT	mapped	True
+3209.0	Q9WXN8	0.9653465346534653	606	COG0747.1	1.0	585	930	atlas_source\code\aln_nLB3\COG0747.1\mafft-dash.aln	5a7d540c3b1c087a4735b9fb8dfd13a01937cf8bcb6adf3eae3bf92433e1773f	False	2O7I	False	585	Q9WXN8_THEMA	mapped	True
+	P32436	1.0	281	COG1307.1	1.0	281	371	atlas_source\code\aln_nLB3\COG1307.1\mafft-dash.aln	c3a176a651fc693697bdeba52e57084d28ec93184110e1e346106f1381f98647	False	3FYS	False	281	DEGV_BACSU	mapped	True
+	Q8DQI6	1.0	281	COG1307.1	1.0	281	371	atlas_source\code\aln_nLB3\COG1307.1\mafft-dash.aln	c3a176a651fc693697bdeba52e57084d28ec93184110e1e346106f1381f98647	False	6CNG	False	281	Y652_STRR6	mapped	True
+	Q8DP17	1.0	282	COG1307.1	1.0	282	371	atlas_source\code\aln_nLB3\COG1307.1\mafft-dash.aln	c3a176a651fc693697bdeba52e57084d28ec93184110e1e346106f1381f98647	False	6NOK	False	282	Y1415_STRR6	mapped	True
+	P0A0N2	1.0	288	COG1307.1	1.0	288	371	atlas_source\code\aln_nLB3\COG1307.1\mafft-dash.aln	c3a176a651fc693697bdeba52e57084d28ec93184110e1e346106f1381f98647	False	6ALW	False	288	YU230_STAAU	mapped	True
+	Q8DPT4	1.0	279	COG1307.1	1.0	279	371	atlas_source\code\aln_nLB3\COG1307.1\mafft-dash.aln	c3a176a651fc693697bdeba52e57084d28ec93184110e1e346106f1381f98647	False	6NR1	False	279	Y1019_STRR6	mapped	True
