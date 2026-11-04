@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-27T19:35:43.276795+00:00",
+  "partial": false,
+  "stratum": "primary",
+  "assemblies_checked": 144,
+  "independent_dense_distance_checks": [
+    {
+      "pdb": "2A9S",
+      "assembly_id": "1",
+      "chain_a": "A",
+      "chain_b": "B",
+      "contact_pairs": 454
+    },
+    {
+      "pdb": "1O7X",
+      "assembly_id": "1",
+      "chain_a": "A",
+      "chain_b": "B",
+      "contact_pairs": 1027
+    },
+    {
+      "pdb": "2IGI",
+      "assembly_id": "1",
+      "chain_a": "A",
+      "chain_b": "B",
+      "contact_pairs": 342
+    },
+    {
+      "pdb": "1XWO",
+      "assembly_id": "1",
+      "chain_a": "A",
+      "chain_b": "B",
+      "contact_pairs": 396
+    },
+    {
+      "pdb": "4Z6K",
+      "assembly_id": "1",
+      "chain_a": "A",
+      "chain_b": "B",
+      "contact_pairs": 132
+    },
+    {
+      "pdb": "5A3V",
+      "assembly_id": "1",
+      "chain_a": "A",
+      "chain_b": "B",
+      "contact_pairs": 246
+    }
+  ],
+  "failures": [],
+  "passed": true
+}
