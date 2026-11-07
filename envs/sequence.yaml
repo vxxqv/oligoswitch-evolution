@@ -1,8 +1,0 @@
-name: oligoswitch-sequence
-channels: [conda-forge, bioconda]
-dependencies:
-  - mmseqs2=15.6f452
-  - mafft=7.525
-  - trimal=1.4.1
-  - meme=5.5.7
-  - hmmer=3.4
