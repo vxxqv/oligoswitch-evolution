@@ -1,0 +1,257 @@
+{
+  "atlas": {
+    "screened_groups": 474,
+    "variable_groups": 427,
+    "monomorphic_groups": 47,
+    "coarse_families": 415,
+    "tip_observations": 10328,
+    "tip_count": {
+      "minimum": 10.0,
+      "q25": 12.0,
+      "median": 16.0,
+      "q75": 26.5,
+      "maximum": 335.0
+    },
+    "fits": 3416,
+    "root_sensitivity": [
+      {
+        "tree": "contree",
+        "source_error": 0.0,
+        "groups": 427,
+        "direction_reversal": 260,
+        "gain_all_roots": 101,
+        "loss_all_roots": 65,
+        "lower_boundary_supported": 0,
+        "upper_boundary_supported": 109,
+        "upper_plateau": 35
+      },
+      {
+        "tree": "contree",
+        "source_error": 0.05,
+        "groups": 427,
+        "direction_reversal": 274,
+        "gain_all_roots": 99,
+        "loss_all_roots": 54,
+        "lower_boundary_supported": 158,
+        "upper_boundary_supported": 93,
+        "upper_plateau": 20
+      },
+      {
+        "tree": "contree",
+        "source_error": 0.15,
+        "groups": 427,
+        "direction_reversal": 264,
+        "gain_all_roots": 108,
+        "loss_all_roots": 55,
+        "lower_boundary_supported": 253,
+        "upper_boundary_supported": 85,
+        "upper_plateau": 14
+      },
+      {
+        "tree": "contree",
+        "source_error": 0.3,
+        "groups": 427,
+        "direction_reversal": 189,
+        "gain_all_roots": 169,
+        "loss_all_roots": 68,
+        "lower_boundary_supported": 336,
+        "upper_boundary_supported": 112,
+        "upper_plateau": 9
+      },
+      {
+        "tree": "treefile",
+        "source_error": 0.0,
+        "groups": 427,
+        "direction_reversal": 259,
+        "gain_all_roots": 100,
+        "loss_all_roots": 66,
+        "lower_boundary_supported": 0,
+        "upper_boundary_supported": 110,
+        "upper_plateau": 36
+      },
+      {
+        "tree": "treefile",
+        "source_error": 0.05,
+        "groups": 427,
+        "direction_reversal": 276,
+        "gain_all_roots": 101,
+        "loss_all_roots": 49,
+        "lower_boundary_supported": 158,
+        "upper_boundary_supported": 93,
+        "upper_plateau": 21
+      },
+      {
+        "tree": "treefile",
+        "source_error": 0.15,
+        "groups": 427,
+        "direction_reversal": 265,
+        "gain_all_roots": 108,
+        "loss_all_roots": 53,
+        "lower_boundary_supported": 254,
+        "upper_boundary_supported": 84,
+        "upper_plateau": 14
+      },
+      {
+        "tree": "treefile",
+        "source_error": 0.3,
+        "groups": 427,
+        "direction_reversal": 189,
+        "gain_all_roots": 169,
+        "loss_all_roots": 69,
+        "lower_boundary_supported": 338,
+        "upper_boundary_supported": 112,
+        "upper_plateau": 9
+      }
+    ],
+    "primary_coarse_family_reversal": {
+      "families": 415,
+      "mean": 0.608433734939759,
+      "percentile_95": [
+        0.5614457831325301,
+        0.6542168674698795
+      ],
+      "bootstrap_replicates": 10000,
+      "seed": 20261127
+    },
+    "primary_rates": {
+      "minimum": 0.0032492630332248,
+      "q25": 0.06689228164504504,
+      "median": 0.1462651841585821,
+      "q75": 0.26434136755988685,
+      "maximum": 999.9999999999998
+    },
+    "primary_expected_jumps": {
+      "minimum": 1.007271422653458,
+      "q25": 2.4889624302348836,
+      "median": 5.140247048488748,
+      "q75": 12.939728905888103,
+      "maximum": 80001.96888025585
+    },
+    "primary_endpoint_change_to_jump_ratio": {
+      "minimum": 0.0004999999999999893,
+      "q25": 0.725978732908727,
+      "median": 0.8341916027928603,
+      "q75": 0.9049413584526843,
+      "maximum": 0.9944843464165325
+    },
+    "primary_root_likelihood_spread_max": 1.9895196601282805e-13,
+    "primary_total_jump_spread_max": 2.9103830456733704e-11,
+    "primary_continuum_grid_difference_max": 0.0,
+    "multiple_archived_roots": 2,
+    "ascertainment_fits": 854,
+    "ascertainment": [
+      {
+        "source_error": 0.0,
+        "groups": 427,
+        "direction_reversal": 262,
+        "reversal_class_changes": 3,
+        "conditional_rate": {
+          "minimum": 0.0001,
+          "q25": 0.056795004402441146,
+          "median": 0.1400685724183657,
+          "q75": 0.2578088466162973,
+          "maximum": 999.9999999999998
+        },
+        "rate_ratio_to_unconditional": {
+          "minimum": 0.0013090742847570406,
+          "q25": 0.8153384959331602,
+          "median": 0.9846333976220562,
+          "q75": 0.9998729766047978,
+          "maximum": 1.0000004623563654
+        },
+        "lower_boundary_supported": 77,
+        "upper_boundary_supported": 107
+      },
+      {
+        "source_error": 0.15,
+        "groups": 427,
+        "direction_reversal": 266,
+        "reversal_class_changes": 1,
+        "conditional_rate": {
+          "minimum": 0.0001,
+          "q25": 0.0001,
+          "median": 0.0480950936645502,
+          "q75": 0.1355116406055501,
+          "maximum": 999.9999999999998
+        },
+        "rate_ratio_to_unconditional": {
+          "minimum": 1.920141938638804e-06,
+          "q25": 0.9841573215412878,
+          "median": 0.999899586070537,
+          "q75": 1.0,
+          "maximum": 1.000000000009845
+        },
+        "lower_boundary_supported": 258,
+        "upper_boundary_supported": 83
+      }
+    ]
+  },
+  "structure": {
+    "assemblies": 144,
+    "families": 30,
+    "multimers": 95,
+    "subunit_counts": {
+      "1": 49,
+      "2": 63,
+      "3": 1,
+      "4": 21,
+      "8": 5,
+      "10": 5
+    },
+    "all_connected": true,
+    "strict_sequence_assemblies": 131,
+    "settings_isomorphic": {
+      "minimum": 0.125,
+      "q25": 0.9375,
+      "median": 1.0,
+      "q75": 1.0,
+      "maximum": 1.0
+    },
+    "settings_isomorphic_mean": 0.906578947368421,
+    "settings_isomorphic_family_mean": {
+      "families": 25,
+      "mean": 0.8962083333333333,
+      "percentile_95": [
+        0.8260208333333334,
+        0.9545208333333334
+      ],
+      "bootstrap_replicates": 10000,
+      "seed": 20261127
+    },
+    "atom_displacement_bound": {
+      "minimum": 0.0513620112397177,
+      "q25": 0.9388006444559491,
+      "median": 1.1198318037282544,
+      "q75": 1.1584279973148355,
+      "maximum": 1.4009452925354466
+    },
+    "same_state_as_source": 139,
+    "alternate_assemblies": 40,
+    "alternate_entries": 12,
+    "alternate_accessions": 9,
+    "alternate_families": 6
+  },
+  "sources": [
+    {
+      "path": "math/atlas_results/family_results.csv",
+      "sha256": "3a41ccb9a744f85951df980849007e44d5000ecf16a42f4d26a433f74a73951b"
+    },
+    {
+      "path": "math/ascertainment_results/ascertainment_results.csv",
+      "sha256": "efbe350b3566d94bf7f29c59bc5c88b6046ec4ca39900a7767cc51bafa8ea006"
+    },
+    {
+      "path": "graph_analysis/results/primary_graphs.csv",
+      "sha256": "7673356ad8402d1beaa7bc186c1296ba0200d017641f27e31f8a62e6d8f7b41f"
+    },
+    {
+      "path": "cohort/assembly_manifest.tsv",
+      "sha256": "48dbc188b8a76428da7e85db26ae99ab6b742092814a24bba8e9f5d427289e76"
+    },
+    {
+      "path": "cohort/assembly_discordance_manifest.tsv",
+      "sha256": "bd766b525a91439cbd69a9db40b5b66970cc1d1f3f4570723d0fc8b4af235365"
+    }
+  ],
+  "bootstrap_interpretation": "Descriptive family-resampling stability in the selected panel; not a probability sample of all proteins."
+}
