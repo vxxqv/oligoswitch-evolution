@@ -17,8 +17,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 556,
-      "sha256": "403f446a0107a4c3cd88f5de8526f9c8fb0638841cbede2fcaf1dbd4eecdb704"
+      "bytes": 588,
+      "sha256": "0024214d3a5ea8aa9b965001e495aab11831d6c9b585507aa1c9401475f47639"
     },
     {
       "path": "DATA_SOURCES.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5769,
-      "sha256": "83923f14438602f422bce6768d6abe8df594119c2f9d487d68f055df1c8f0b1e"
+      "bytes": 6008,
+      "sha256": "2f68cd02275e6ff0c64ad9a90afe5b52819bee80c443355254d5e8d0b2f6cb2c"
     },
     {
       "path": "bundle_index.json",
