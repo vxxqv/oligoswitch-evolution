@@ -82,6 +82,10 @@ The matched conservation result and every fixed sensitivity include zero within 
 
 The repository contains scientific code and data. Manuscripts, submission documents, publishing helpers, private execution receipts and bundled Python installations are excluded.
 
+## Citation
+
+Patni V (2026). OligoSwitch Evolution, version 2.0.0. Zenodo. [doi:10.5281/zenodo.24606577](https://doi.org/10.5281/zenodo.24606577).
+
 ## Previous release
 
 Patni V. OligoSwitch Evolution. Version v1.0.0. Zenodo. Published August 29, 2026. doi:10.5281/zenodo.22162148.
