@@ -1,5 +1,7 @@
 # OligoSwitch Evolution
 
+[Versioned research archive](https://doi.org/10.5281/zenodo.24606577)
+
 Structural bioinformatics framework for studying evolutionary changes in homomeric protein oligomeric state.
 
 This release evaluates uncertainty in oligomeric-state inference, interface graphs, conservation, and mass-photometry assignments.
