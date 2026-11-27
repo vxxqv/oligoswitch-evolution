@@ -1,0 +1,16 @@
+{
+  "completed_utc": "2026-11-27T19:32:12.147043+00:00",
+  "candidate_entries": 12,
+  "retained_entries": 12,
+  "retained_assemblies": 40,
+  "retained_accessions": 9,
+  "retained_families": 6,
+  "screened_records": 40,
+  "secondary_status_counts": {
+    "included": 40
+  },
+  "exclusion_reasons": {},
+  "entries_with_multiple_retained_states": 12,
+  "disconnected_assemblies_r5_k3": 0,
+  "protocol_sha256": "5914abea047748520dc9fa8f64d9ac3827ac308864d4ce69b9fa7f1fd7e5789b"
+}
