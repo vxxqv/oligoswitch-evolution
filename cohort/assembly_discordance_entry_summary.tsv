@@ -1,0 +1,13 @@
+accession	family_id	pdb_id	retained_assemblies	retained_component_counts_r5_k3	retained_cycle_ranks_r5_k3	retained_edge_counts_r5_k3	retained_subunit_counts
+P11447	COG0165.1	1TJ7	2	[1]	[0, 3]	[1, 6]	[2, 4]
+Q08257	COG0604.1	1YB5	2	[1]	[0, 1]	[1, 4]	[2, 4]
+Q6XBH1	COG1409.1	2ZO9	2	[1]	[0, 7]	[1, 12]	[2, 6]
+Q6XBH1	COG1409.1	2ZOA	2	[1]	[0, 7]	[1, 12]	[2, 6]
+Q6XBH1	COG1409.1	3D03	4	[1]	[0, 7]	[1, 12]	[2, 6]
+Q72G28	COG1335.1	3HU5	2	[1]	[0, 3]	[1, 6]	[2, 4]
+Q53865	COG0604.1	3HZZ	5	[1]	[0, 3]	[1, 6]	[2, 4]
+Q92MR2	COG0371.1	3UHJ	7	[1]	[0, 2, 9]	[1, 5, 16]	[2, 4, 8]
+Q92MZ8	COG0604.1	3UOG	2	[1]	[0, 3]	[1, 6]	[2, 4]
+Q1M7F4	COG1335.1	5BK6	3	[1]	[0, 3]	[1, 6]	[2, 4]
+A4JGS8	COG0380.1	5TVG	6	[1]	[0, 1]	[1, 4]	[2, 4]
+Q1M7F4	COG1335.1	6AZS	3	[1]	[0, 3]	[1, 6]	[2, 4]
