@@ -7,9 +7,10 @@ authors:
     given-names: "Vivaan"
     affiliation: "Independent Researcher"
 version: 2.0.0
-date-released: 2026-11-28
+date-released: 2026-11-27
 repository-code: "https://github.com/vxxqv/oligoswitch-evolution"
 url: "https://github.com/vxxqv/oligoswitch-evolution/releases/tag/v2.0.0"
+doi: "10.5281/zenodo.24606577"
 license: MIT
 keywords:
   - protein oligomerization
