@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-27T19:32:00.124252+00:00",
+  "partial": false,
+  "proteins": 144,
+  "mapped_proteins": 104,
+  "strict_mapping_eligible": 103,
+  "multiple_optimal_alignments": 1,
+  "mapping_rows": 35324,
+  "alignment_method": "exact match or global BLOSUM62; gap open -10, extension -0.5",
+  "strict_rule": "unique optimum, at least 90% mapped identity and at least 80% canonical coverage"
+}
