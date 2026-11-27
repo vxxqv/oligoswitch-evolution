@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "independent_model_error_maximum": 3.1086244689504383e-15,
+  "analytic_cases": 63,
+  "continuum_finite_cases": 9,
+  "randomized_enclosure_cases": 40,
+  "absolute_tolerance": 1e-08,
+  "finite_difference_tolerance": 1e-06,
+  "maximum_dense_grid_escape": 1.1368683772161603e-13
+}
