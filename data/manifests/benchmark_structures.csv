@@ -1,9 +1,0 @@
-family_id,pdb_id,assembly_id,expected_state,expected_chain_count,evidence,source_doi
-pyrR,1A3C,1,dimer,2,author-defined biological assembly,10.1016/S0969-2126(98)00142-5
-pyrR,1NON,1,tetramer,4,author-defined biological assembly,10.1016/S0022-2836(05)80085-0
-pyrR,1W30,1,tetramer,4,author and software-defined biological assembly,10.1107/S0907444904019714
-triosephosphate_isomerase,1B9B,1,tetramer,4,author and PISA-defined biological assembly,10.1002/(SICI)1097-0134(19991115)37:3<441::AID-PROT10>3.0.CO;2-U
-triosephosphate_isomerase,1TIM,1,dimer,2,author and PISA-defined biological assembly,10.1021/bi00380a006
-triosephosphate_isomerase,1HTI,1,dimer,2,author and PISA-defined biological assembly,10.1006/jmbi.1995.0318
-triosephosphate_isomerase,4TIM,1,dimer,2,author and PISA-defined biological assembly,10.1016/0022-2836(92)90370-3
-triosephosphate_isomerase,5TIM,1,dimer,2,author and PISA-defined biological assembly,10.1002/j.1460-2075.1991.tb07784.x
