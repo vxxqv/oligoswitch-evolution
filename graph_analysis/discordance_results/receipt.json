@@ -1,0 +1,8 @@
+{
+  "assemblies": 40,
+  "families": 6,
+  "settings": 1280,
+  "manifest_sha256": "bd766b525a91439cbd69a9db40b5b66970cc1d1f3f4570723d0fc8b4af235365",
+  "manifest_file": "assembly_discordance_manifest.tsv",
+  "code_sha256": "507e9e70d6ddc0b1455a7bb2290eb52bea62b63c603196c1098d9fa6d07ef58e"
+}
