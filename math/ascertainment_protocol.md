@@ -1,0 +1,7 @@
+# Ascertainment sensitivity
+
+Added after the first full primary atlas run and the independent simulation audit. The simulation demonstrated bias from excluding constant observed characters. After resolving multiple archived root records, the final screen excludes 47 constant-state groups; this secondary analysis conditions the likelihood on observed tip variation for the remaining 427. The initial 425-group results, preceding resolution of two primary parser failures, are archived by code fingerprint.
+
+Use maximum-likelihood source trees and declared source-error values 0 and 0.15. Keep state coding, rates, search grid and root calculations identical to the primary run. Under the ER model with symmetric emissions, P(all observations constant)=k*P(all observations equal the first state). Divide the observed-data likelihood by one minus this probability. Save complete rate profiles and rerooting ranges. Report paired shifts without selecting cases or redefining the primary analysis.
+
+This adjustment addresses the stated variable-character criterion within the fitted state alphabet. It does not correct all structural-deposition, taxonomic, resolution, family-size or observed-state-alphabet ascertainment. Conditional event expectations at a given parameter value do not change merely by conditioning on a deterministic property of the already observed data; differences arise because fitted parameters change. Large upper or lower profile support remains a warning about weak rate information, not a resolved uncertainty interval.
