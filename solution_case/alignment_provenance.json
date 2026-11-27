@@ -1,0 +1,26 @@
+{
+  "input": {
+    "path": "solution_case/extant_cs_proteins.fasta",
+    "sha256": "aefd6216ed416bcfa693df2e4f1c736cf9e2e2cb2774589b5f51871df95c0d96"
+  },
+  "MAFFT": {
+    "method": "msa-toolkit align; MAFFT as documented by the service",
+    "software_version": "not reported by service",
+    "path": "solution_case/cs_mafft_smarts.fasta",
+    "sha256": "759507b17778349f1b7e298458503c71936822fbb761ad597fb7c3c55c200b05",
+    "date": "2026-11-27"
+  },
+  "ClustalOmega": {
+    "parameters": {
+      "stype": "protein",
+      "outfmt": "fa",
+      "order": "input",
+      "iterations": "2",
+      "pim": "true"
+    },
+    "path": "solution_case/cs_clustalo.fasta",
+    "sha256": "408bef77bdd5386f887948591f9823a15c33feae23a3d5cf0590453357f0debb",
+    "service": "https://www.ebi.ac.uk/Tools/services/rest/clustalo",
+    "date": "2026-11-27"
+  }
+}
