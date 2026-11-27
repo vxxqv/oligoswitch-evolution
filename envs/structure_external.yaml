@@ -1,6 +1,0 @@
-name: oligoswitch-structure-external
-channels: [conda-forge, bioconda]
-dependencies:
-  - foldseek=9.427df8a
-  - dssp=4.4.7
-
