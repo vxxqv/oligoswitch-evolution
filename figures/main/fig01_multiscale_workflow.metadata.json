@@ -1,9 +1,0 @@
-{
-  "figure": "figures\\main\\fig01_multiscale_workflow.png",
-  "analytical_question": "How do evidence layers connect without conflating observation and prediction?",
-  "takeaway": "The workflow preserves independent-family inference and escalates compute only after evidence gates pass.",
-  "source_sha256": {},
-  "generated_utc": "2026-08-27T15:53:30.331373+00:00",
-  "seed": 20260827,
-  "renderer": "Pillow"
-}
