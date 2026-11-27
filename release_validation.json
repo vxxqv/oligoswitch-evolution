@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "tested_python": "3.12.14",
+  "tested_platform": "Windows",
+  "unit_tests": 23,
+  "test_counts": {
+    "checks/test_archive_safety.py": 1,
+    "cohort/test_polymer_graphs.py": 3,
+    "graph_analysis/test_filtration.py": 4,
+    "math/test_root_sensitivity.py": 9,
+    "cohort/conservation/test_conservation.py": 4,
+    "cohort/sasa/test_sasa.py": 2
+  },
+  "deep_analysis_commands": 19,
+  "additional_numeric_gate_passed": true,
+  "figure_and_summary_commands": 4,
+  "compiled_python_files": 44,
+  "newly_refitted_atlas_models": 4,
+  "archived_atlas_models_not_refitted_in_release_check": 3412,
+  "archived_ascertainment_models_not_refitted_in_release_check": 854,
+  "study_summary_matches_baseline": true,
+  "core_analysis_sha256": {
+    "math/root_sensitivity.py": "0ed8992e64e5aa6c761135c51a664bddac30f704e0c3c254d0ebcf46dacdf5a4",
+    "math/run_atlas.py": "47ba46675c3bce83615f796fbdb3dff178dae3c62dee097919baedee722b073f",
+    "math/atlas_protocol.md": "aff786aa10331fb7d17c0311a517623f3c1f4bedaf0f47cced6262d4bc597ecb"
+  },
+  "bundles": 14,
+  "bundled_files": 21515,
+  "bundle_bytes": 175659256,
+  "largest_bundle_bytes": 52287992,
+  "bundle_index_sha256": "90b75e50367ce605af8a4d0df79a6f2cc32d292f00abb8f7d7fd295d28081e96",
+  "notes": [
+    "Validation used a separately extracted scientific working copy.",
+    "The complete original fitting outputs are included; four models were newly fitted during this portability check.",
+    "The first packaging test command was corrected to use pytest for function-style tests; the complete corrected suite passed.",
+    "The release omits manuscripts, submission documents, private review material and service receipts, fulltext papers, installed dependencies, and publishing helpers."
+  ]
+}
