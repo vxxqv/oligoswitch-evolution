@@ -1,0 +1,49 @@
+{
+  "code_changes": [
+    {
+      "path": "make_figures.py",
+      "original_sha256": "6119c645a7cb9f952551773853a46247a1bd51e202eac9e4bb6a5516dec3a616",
+      "public_sha256": "f81aed1d2dc6a95bb6366b9af7945db3be597bdb66ef01c85f4178ae5fe1ddbf",
+      "change": "portable source/output path handling only"
+    },
+    {
+      "path": "solution_case/source_identity.py",
+      "original_sha256": "876635cda430007a769faf11bb7995a597a8ba4577a39536e1a400d11027002d",
+      "public_sha256": "202982d17fd3ee1a26b90ff664972bfcc12dc50132ad3e77c220c0c2da1a4db0",
+      "change": "source supplement path made relative; non-analytical fulltext/workbook previews omitted"
+    },
+    {
+      "path": "cohort/conservation/analyze_conservation.py",
+      "original_sha256": "b401ad58e98a1073c06bac954718f63c55c75f6c88f61a62e83c78a0371808dc",
+      "public_sha256": "ca8ca4aff9053f560f9e8cca2c858ad80780e70e950493bee4e5948ac5020a9f",
+      "change": "portable source/output path handling only"
+    },
+    {
+      "path": "cohort/conservation/analyze_conservation.py",
+      "original_sha256": "ca8ca4aff9053f560f9e8cca2c858ad80780e70e950493bee4e5948ac5020a9f",
+      "public_sha256": "3b3dc9de82ec4d6253546f967a12bd0c4fa49b2bcce8b31e680d0a683c47930b",
+      "change": "portable source/output path handling only"
+    },
+    {
+      "path": "cohort/conservation/validate_conservation.py",
+      "original_sha256": "2d449d3faf63006ef76622c61c283807b20268678cbbf0e769e414ee588887cd",
+      "public_sha256": "096f1cd3a38f7d064935bc5e54649b0bd04e203fbd2bfbd5cc9247cd64973cf0",
+      "change": "portable source/output path handling only"
+    },
+    {
+      "path": "validation/root_math/check_multiple_roots.py",
+      "original_sha256": "617dc7e8b1ba34b9033f5bbdd4e5bb761b4490c32c5b60a06f4fb6deb6751be0",
+      "public_sha256": "42506b750961031761eb81d534ddae4258e83dd4add5a4d862b08c5397dc4c8b",
+      "change": "portable source/output path handling only"
+    }
+  ],
+  "metadata_changes": [
+    {
+      "source": "audit_existing/root_math/multiple_roots_audit.json",
+      "change": "absolute workspace paths converted to relative scientific paths",
+      "original_sha256": "a6d2aea3cea154cd9c878baf9823dadf3473225a2a5503ddb720173bda5407d9",
+      "public_sha256": "f8f2e9c4bd3c0ba95a3e38b5d3130a1add37d7df0176c87e31ad1ef0334f6286"
+    }
+  ],
+  "statement": "Core likelihood-model and atlas-fitting source bytes are preserved. Original validation hashes remain unchanged. Scientific values in source files are unchanged."
+}
