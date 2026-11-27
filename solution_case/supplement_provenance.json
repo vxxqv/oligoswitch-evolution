@@ -1,0 +1,136 @@
+[
+  {
+    "name": "41467_2024_54408_MOESM3_ESM.docx",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11615384/supplementaryFiles",
+    "source_doi": "10.1038/s41467-024-54408-6",
+    "retrieved_at": "2026-11-27T18:53:57.288005+00:00",
+    "bytes": 61327,
+    "sha256": "1e37abb8615dccd7ba00ccf1968a035dec8233955b0156abfcf3628a396d7456"
+  },
+  {
+    "name": "41467_2024_54408_MOESM6_ESM.zip",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11615384/supplementaryFiles",
+    "source_doi": "10.1038/s41467-024-54408-6",
+    "retrieved_at": "2026-11-27T18:53:57.317190+00:00",
+    "bytes": 6866081,
+    "sha256": "5e16feb70f7c15af8b40017992e2a5f2bd2b952f02564f6cc4173f5399802363",
+    "members": [
+      {
+        "name": "Source Data/",
+        "bytes": 0
+      },
+      {
+        "name": "Source Data/Source Data legend.txt",
+        "bytes": 2046
+      },
+      {
+        "name": "Source Data/SourceData_Fig1.xlsx",
+        "bytes": 722287
+      },
+      {
+        "name": "Source Data/SourceData_Fig2.xlsx",
+        "bytes": 573888
+      },
+      {
+        "name": "Source Data/SourceData_Fig3.xlsx",
+        "bytes": 979134
+      },
+      {
+        "name": "Source Data/SourceData_Fig4.xlsx",
+        "bytes": 513057
+      },
+      {
+        "name": "Source Data/SourceData_Fig5.xlsx",
+        "bytes": 324934
+      },
+      {
+        "name": "Source Data/SourceData_S11.xlsx",
+        "bytes": 642904
+      },
+      {
+        "name": "Source Data/SourceData_S12.xlsx",
+        "bytes": 26253
+      },
+      {
+        "name": "Source Data/SourceData_S13.xlsx",
+        "bytes": 110231
+      },
+      {
+        "name": "Source Data/SourceData_S2.xlsx",
+        "bytes": 879403
+      },
+      {
+        "name": "Source Data/SourceData_S3.xlsx",
+        "bytes": 310470
+      },
+      {
+        "name": "Source Data/SourceData_S6.xlsx",
+        "bytes": 511953
+      },
+      {
+        "name": "Source Data/SourceData_S7.xlsx",
+        "bytes": 801818
+      },
+      {
+        "name": "Source Data/SourceData_S8.xlsx",
+        "bytes": 525781
+      },
+      {
+        "name": "Source Data/__MACOSX/",
+        "bytes": 0
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_Fig1.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_Fig2.xlsx",
+        "bytes": 344
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_Fig3.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_Fig4.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_Fig5.xlsx",
+        "bytes": 344
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S11.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S12.xlsx",
+        "bytes": 344
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S13.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S2.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S3.xlsx",
+        "bytes": 368
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S6.xlsx",
+        "bytes": 312
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S7.xlsx",
+        "bytes": 312
+      },
+      {
+        "name": "Source Data/__MACOSX/._SourceData_S8.xlsx",
+        "bytes": 312
+      }
+    ]
+  }
+]
