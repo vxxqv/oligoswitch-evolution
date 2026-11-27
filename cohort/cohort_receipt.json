@@ -1,0 +1,40 @@
+{
+  "completed_utc": "2026-11-27T19:31:56.057788+00:00",
+  "partial": false,
+  "selected_assemblies": 144,
+  "selected_families": 30,
+  "selected_accessions": 144,
+  "selected_canonical_sequence_hashes": 144,
+  "screened_families": 42,
+  "screened_entry_decisions": 601,
+  "screened_proteins": 410,
+  "exclusion_reason_counts": {
+    "missing_domain_mapping": 235,
+    "alternate_assembly_stoichiometry": 21,
+    "domain_architecture_mismatch": 121,
+    "no_entry_passes_search_filters": 46,
+    "construct_coverage": 34,
+    "construct_or_membrane_title_flag": 17,
+    "uniprot_membrane_feature": 11,
+    "uniprot_mapping": 2
+  },
+  "family_state_count_distribution": {
+    "2": 12,
+    "1": 15,
+    "3": 2,
+    "4": 1
+  },
+  "subunit_count_distribution": {
+    "2": 63,
+    "4": 21,
+    "1": 49,
+    "8": 5,
+    "10": 5,
+    "3": 1
+  },
+  "disconnected_at_r5_k3": 0,
+  "total_contact_pairs_r5": 31783,
+  "minimum_observed_coverage": 0.8127659574468085,
+  "protocol_sha256": "cfd161083570df61fda3c9073430d2d3f187ba84ec289c8dd524ac1c182a5364",
+  "candidate_freeze_sha256": "04498f7f106d12cd82787fbc2a25d933d7c5dc5f58dd5a09ff4db956d9e779b7"
+}
